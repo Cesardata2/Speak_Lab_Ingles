@@ -1,0 +1,87 @@
+# module: m6 | Números, tiempo y fechas | 🔢 | #f5a524 | Contar, dar la hora, decir el día y el precio. | vocab
+## l1 | Del 0 al 10 | 🔟 | La base de todo conteo.
+zero|/ˈziroʊ/|zí:rou|cero|Un _zorro_ sin patas: *cero* patas.|🦊0️⃣|I have zero problems.|Tengo cero problemas.
+one|/wʌn/|uan|uno|Un _guante_ (uan) para *una* sola mano.|🧤1️⃣|I have one brother.|Tengo un hermano.
+two|/tu/|tu:|dos|_Tú_ y yo: somos *dos*.|👫2️⃣|Two coffees, please.|Dos cafés, por favor.
+three|/θri/|thri:|tres|Un _tren_ con *tres* vagones.|🚆3️⃣|I have three cats.|Tengo tres gatos.
+four|/fɔr/|fo:r|cuatro|Un _foro_ con *cuatro* sillas.|🪑4️⃣|There are four chairs.|Hay cuatro sillas.
+five|/faɪv/|faiv|cinco|_Faif_: un _fan_ saluda con *cinco* dedos.|🖐️5️⃣|Give me five!|¡Choca esos cinco!
+six|/sɪks/|siks|seis|Un _sicks_ (sexto) hexágono: *seis* lados.|⬡6️⃣|I wake up at six.|Me despierto a las seis.
+seven|/ˈsɛvən/|séven|siete|Una tienda _Seven_ abre los *siete* días de la semana.|🏪7️⃣|I have seven books.|Tengo siete libros.
+eight|/eɪt/|eit|ocho|Un _eit_ (hay) pulpo con *ocho* brazos.|🐙8️⃣|It is eight o'clock.|Son las ocho.
+nine|/naɪn/|nain|nueve|_Nain_: un _enano_ con *nueve* sombreros.|🧙9️⃣|I have nine pens.|Tengo nueve lapiceros.
+ten|/tɛn/|ten|diez|_Ten_ (tienes) *diez* dedos.|🙌🔟|I have ten fingers.|Tengo diez dedos.
+## l2 | Del 11 al 20 | 🔢 | Los números que más confunden.
+eleven|/ɪˈlɛvən/|ilé:ven|once|Un _elefante_ _vende_ *once* bananas.|🐘🍌|It is eleven o'clock.|Son las once.
+twelve|/twɛlv/|tuélv|doce|_Tuelv_: dos _huevos_ por *doce* docenas.|🥚1️⃣2️⃣|I have twelve eggs.|Tengo doce huevos.
+thirteen|/ˌθɝˈtin/|thertí:n|trece|_Tertín_: *trece* gatos negros en el tejado.|🐈‍⬛1️⃣3️⃣|She is thirteen.|Ella tiene trece años.
+fourteen|/ˌfɔrˈtin/|fortí:n|catorce|_Fortín_ con *catorce* soldados.|🏰⚔️|He is fourteen.|Él tiene catorce años.
+fifteen|/ˌfɪfˈtin/|fiftí:n|quince|_Fiftín_: *quince* quinceañeras bailan el vals.|💃1️⃣5️⃣|I have fifteen minutes.|Tengo quince minutos.
+sixteen|/ˌsɪksˈtin/|sikstí:n|dieciséis|Es _six_ más _teen_: *dieciséis*, sweet sixteen.|🎂1️⃣6️⃣|She is sixteen.|Ella tiene dieciséis años.
+seventeen|/ˌsɛvənˈtin/|seventí:n|diecisiete|_Seven_ más _teen_: *diecisiete* años.|🎓1️⃣7️⃣|He is seventeen.|Él tiene diecisiete años.
+eighteen|/ˌeɪˈtin/|eití:n|dieciocho|_Eit_ más _teen_: *dieciocho*, mayoría de edad.|🪪1️⃣8️⃣|I am eighteen.|Tengo dieciocho años.
+nineteen|/ˌnaɪnˈtin/|naintí:n|diecinueve|_Nain_ más _teen_: *diecinueve* años.|🎈1️⃣9️⃣|She is nineteen.|Ella tiene diecinueve años.
+twenty|/ˈtwɛnti/|tuénti|veinte|_Tuenti_: *veinte* personas en la fiesta.|🎉2️⃣0️⃣|I am twenty.|Tengo veinte años.
+## l3 | Decenas y cientos | 💯 | Para llegar a cualquier cifra.
+thirty|/ˈθɝti/|thérti|treinta|Una _tertulia_ con *treinta* invitados.|🗣️3️⃣0️⃣|I have thirty soles.|Tengo treinta soles.
+forty|/ˈfɔrti/|fó:rti|cuarenta|_Forty_: un _fortín_ con *cuarenta* soldados.|🏰4️⃣0️⃣|He is forty.|Él tiene cuarenta años.
+fifty|/ˈfɪfti/|fífti|cincuenta|_Fifty_: la mitad de _cien_: *cincuenta*.|🪙5️⃣0️⃣|It costs fifty soles.|Cuesta cincuenta soles.
+sixty|/ˈsɪksti/|síksti|sesenta|_Siksti_: *sesenta* segundos en un minuto.|⏱️6️⃣0️⃣|There are sixty minutes.|Hay sesenta minutos.
+seventy|/ˈsɛvənti/|séventi|setenta|_Seventi_ suena a _setenta_: *setenta* canas en la barba.|👵7️⃣0️⃣|My grandma is seventy.|Mi abuela tiene setenta.
+eighty|/ˈeɪti/|éiti|ochenta|_Eiti_: *ochenta* años y aún bailo.|🕺8️⃣0️⃣|He is eighty.|Él tiene ochenta años.
+ninety|/ˈnaɪnti/|náinti|noventa|_Nainti_: *noventa* minutos de partido.|⚽9️⃣0️⃣|The game is ninety minutes.|El partido dura noventa minutos.
+hundred|/ˈhʌndrəd/|jándred|cien|El _hundido_ barco cargaba *cien* cofres.|🚢💯|One hundred soles.|Cien soles.
+thousand|/ˈθaʊzənd/|tháusand|mil|Un _tausén_: *mil* soldados forman filas.|🪖1️⃣0️⃣0️⃣0️⃣|A thousand people came.|Vinieron mil personas.
+million|/ˈmɪljən/|míllion|millón|Es casi igual: un _millón_ de estrellas.|⭐💰|One million dollars.|Un millón de dólares.
+first|/fɝst/|ferst|primero|_Fuerza_ para llegar *primero*.|💪🥇|I am first.|Soy el primero.
+second|/ˈsɛkənd/|sékend|segundo|El _secuestro_ de un *segundo*: casi nada.|⏱️2️⃣|She is second.|Ella es la segunda.
+third|/θɝd/|therd|tercero|_Tercio_: el *tercero* de tres hermanos.|🥉3️⃣|He is third.|Él es el tercero.
+half|/hæf/|jaef|mitad|Un _jaf_ (media) naranja: *mitad* y mitad.|🍊✂️|Half an hour.|Media hora.
+## l4 | La hora | 🕒 | Decir qué hora es.
+time|/taɪm/|taim|hora, tiempo, vez|Un reloj _tímido_ marca el *tiempo*.|🕰️😳|What time is it?|¿Qué hora es?
+hour|/ˈaʊɚ/|áuer|hora (60 min)|Una _aura_ de luz dura una *hora*.|✨⏰|One hour.|Una hora.
+minute|/ˈmɪnɪt/|mínit|minuto|Es casi igual: un _minuto_ no alcanza.|⏳|Wait a minute.|Espera un minuto.
+o'clock|/əˈklɑk/|oklá:k|en punto|Un _reloj_ _clock_: son las tres *en punto*.|🕒✅|It is three o'clock.|Son las tres en punto.
+half past|/hæf pæst/|jaef paest|y media|Una _pasta_ cocida a la mitad: *y media*.|🍝🕧|It is half past two.|Son las dos y media.
+quarter|/ˈkwɔrtɚ/|kuó:rter|cuarto, un cuarto|Un _cuartel_: *un cuarto* de la ciudad.|🏰1️⃣4️⃣|A quarter past five.|Las cinco y cuarto.
+past|/pæst/|paest|y (pasada la hora)|Una _pasta_ que se pasó de cocción: *pasadas* las ocho.|🍝🕗|Ten past nine.|Nueve y diez.
+to (hora)|/tu/|tu:|para (faltan)|_Tú_ llegas: faltan cinco *para* las seis.|🕕➡️|Five to six.|Seis menos cinco.
+noon|/nun/|nu:n|mediodía|_Nun_: la _nuna_ (monja) reza al *mediodía*.|⛪☀️|Lunch is at noon.|El almuerzo es a mediodía.
+midnight|/ˈmɪdnaɪt/|mídnait|medianoche|_Mid_ (medio) _night_ (noche): *medianoche*.|🌃🕛|It is midnight.|Es medianoche.
+## l5 | Días y partes del día | 📅 | Semana y momentos del día.
+morning|/ˈmɔrnɪŋ/|mó:rning|mañana|Un gallo canta _morning_ por la *mañana*.|🐓🌅|Good morning!|¡Buenos días!
+afternoon|/ˌæftɚˈnun/|aefternú:n|tarde|Un _after_ de fiesta que empieza a mediodía y dura toda la *tarde*.|🎉🌤️|Good afternoon.|Buenas tardes.
+evening|/ˈivnɪŋ/|í:vning|noche (al llegar)|Un _evento_ al caer la *tarde-noche*.|🌆🎉|Good evening.|Buenas noches.
+night|/naɪt/|nait|noche|Un _nido_ duerme de *noche*.|🪺🌙|Good night.|Buenas noches.
+today|/təˈdeɪ/|tudéi|hoy|_Tú_ y el _día_: *hoy* es tu día.|👉📆|Today is Monday.|Hoy es lunes.
+tomorrow|/təˈmɑroʊ/|tumárou|mañana|_Tomate_ _arrow_: *mañana* siembro tomates.|🍅🌱|See you tomorrow.|Hasta mañana.
+yesterday|/ˈjɛstɚdeɪ/|yésterdei|ayer|Un _yeso_ _ter_: *ayer* me rompí la mano.|🤕🩹|Yesterday was Sunday.|Ayer fue domingo.
+week|/wik/|ui:k|semana|Una _wiki_ guarda toda la *semana*.|📖📆|One week.|Una semana.
+month|/mʌnθ/|manth|mes|Una _manta_ nueva cada *mes*.|🛏️📆|Next month.|El mes próximo.
+year|/jɪr/|yi:r|año|Un _yira_ (gira) completa del sol: un *año*.|☀️🔁|Happy new year!|¡Feliz año nuevo!
+day|/deɪ/|dei|día|El _dey_ (rey) del *día* es el sol.|👑☀️|Every day.|Cada día.
+weekend|/ˈwikˌɛnd/|uí:kend|fin de semana|Una _wiki_ _end_: al fin, *fin de semana*.|🎉📅|Have a nice weekend.|Que tengas buen fin de semana.
+Monday|/ˈmʌndeɪ/|mándei|lunes|El _mundo_ gira y empieza el *lunes*.|🌍1️⃣|See you on Monday.|Nos vemos el lunes.
+Tuesday|/ˈtuzdeɪ/|tiúsdei|martes|_Tu_ _día_: el *martes* es tu día de suerte.|🍀2️⃣|Tuesday is my day off.|El martes es mi día libre.
+Wednesday|/ˈwɛnzdeɪ/|uénsdei|miércoles|_Güen_ _día_: el *miércoles* a mitad de semana.|⚖️3️⃣|Wednesday is busy.|El miércoles es ocupado.
+Thursday|/ˈθɝzdeɪ/|thérsdei|jueves|Un _tercer_ _día_: el *jueves* ya casi viernes.|🕒4️⃣|Thursday is class day.|El jueves hay clase.
+Friday|/ˈfraɪdeɪ/|fráidei|viernes|_Fry_ _day_: *viernes* de papas fritas.|🍟5️⃣|Friday is party day.|El viernes es de fiesta.
+Saturday|/ˈsætɚdeɪ/|sáerdei|sábado|_Saturno_ el *sábado* descansa.|🪐6️⃣|I rest on Saturday.|Descanso el sábado.
+Sunday|/ˈsʌndeɪ/|sándei|domingo|_Sun_ _day_: el sol brilla el *domingo*.|☀️7️⃣|Sunday is family day.|El domingo es día familiar.
+## l6 | Meses y estaciones | 🗓️ | Cuándo en el año.
+January|/ˈdʒænjuɛri/|dyáenyueri|enero|_Jan_ _wary_: *enero* con nieve en la montaña.|❄️🏔️|My birthday is in January.|Mi cumpleaños es en enero.
+February|/ˈfɛbjuɛri/|fébrueri|febrero|Es casi igual: *febrero* corto, el más corto del año.|📅✂️|February is short.|Febrero es corto.
+March|/mɑrtʃ/|ma:rch|marzo|Una _marcha_ en *marzo* por la ciudad.|🚶📆|March is the third month.|Marzo es el tercer mes.
+April|/ˈeɪprəl/|éiprel|abril|Con _a_ _pril_: la lluvia de *abril* en abril.|🌧️🌷|April is rainy.|Abril es lluvioso.
+May|/meɪ/|mei|mayo|Un _mayo_ florido: *mayo* y flores.|🌼📆|May is my favorite month.|Mayo es mi mes favorito.
+June|/dʒun/|dyu:n|junio|El _yun_que de *junio* se calienta.|🔨☀️|June is cold in Lima.|Junio es frío en Lima.
+July|/dʒuˈlaɪ/|dyulái|julio|_Julia_ nació en *julio*.|👩🎂|July is winter.|Julio es invierno.
+August|/ˈɔgəst/|ó:gast|agosto|El emperador _Augusto_ da nombre a *agosto*.|👑🗓️|August is the eighth month.|Agosto es el octavo mes.
+September|/sɛpˈtɛmbɚ/|septémber|septiembre|Es casi igual: *septiembre*.|🍂7️⃣|September is spring in Peru.|Septiembre es primavera en Perú.
+October|/ɑkˈtoʊbɚ/|aktóuber|octubre|Un _octópodo_ en *octubre* se disfraza.|🐙🎃|October is purple.|Octubre es morado.
+November|/noʊˈvɛmbɚ/|nouvémber|noviembre|Es casi igual: *noviembre*.|🍂🕯️|November is dry.|Noviembre es seco.
+December|/dɪˈsɛmbɚ/|disémber|diciembre|Las _brasas_ (embers) de la chimenea calientan *diciembre*.|🎄🔥|December is Christmas.|Diciembre es Navidad.
+spring|/sprɪŋ/|spring|primavera|Un _resorte_ (spring) salta en la *primavera*.|🌸🪀|Spring is beautiful.|La primavera es hermosa.
+summer|/ˈsʌmɚ/|sámer|verano|_Sumar_ días de sol en el *verano*.|☀️➕|Summer is hot.|El verano es caluroso.
+fall|/fɔl/|fo:l|otoño|Las hojas _caen_ (fall) en *otoño*.|🍂⬇️|I like fall.|Me gusta el otoño.
+winter|/ˈwɪntɚ/|uínter|invierno|El _winter_ viene con viento: *invierno* helado.|⛄❄️|Winter is cold.|El invierno es frío.

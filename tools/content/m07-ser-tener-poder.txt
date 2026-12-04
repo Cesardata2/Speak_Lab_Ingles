@@ -1,0 +1,53 @@
+# module: m7 | To be, to have y can | 🔑 | #3b82f6 | Los tres verbos que más vas a usar. Con ellos construyes casi cualquier frase. | vocab
+## l1 | To be (ser y estar): presente | 🟦 | Soy, eres, es, somos, son.
+I am|/aɪ æm/|ai aem|yo soy, yo estoy|Un _ay_ de _amo_: *yo soy* tu amo.|😅👑|I am Cesar.|Yo soy Cesar.
+you are|/ju ɑr/|yu a:r|tú eres, tú estás|_Yu_ _arre_: *tú eres* el caballo.|🐎👉|You are my friend.|Tú eres mi amigo.
+he is|/hi ɪz/|ji: iz|él es, él está|_Ji_ es: *él es* el que ríe.|😆👦|He is a doctor.|Él es doctor.
+she is|/ʃi ɪz/|shi: iz|ella es, ella está|_Chi_ _is_: *ella es* la chica del chal.|👧🧣|She is my mother.|Ella es mi madre.
+it is|/ɪt ɪz/|it iz|es, está (cosa)|_Ítem_: *eso es* una cosa.|📝✅|It is a book.|Es un libro.
+we are|/wi ɑr/|ui a:r|nosotros somos|_Ui_ _arre_: *nosotros somos* los caballos.|🐎🐎|We are students.|Somos estudiantes.
+they are|/ðeɪ ɑr/|dhei a:r|ellos son|_Dei_ _arre_: *ellos son* la manada.|🐎🐎🐎|They are happy.|Ellos están felices.
+## l2 | To be: negativo y preguntas | ❓ | No soy, ¿eres?
+I am not|/aɪ æm nɑt/|ai aem na:t|yo no soy|Un _ay_ de _amo_ y un _nudo_: *no soy* tu amo.|😅🪢|I am not tired.|No estoy cansado.
+he is not|/hi ɪz nɑt/|ji: iz na:t|él no es|*No es* él: _ji_ y un _nudo_.|😆🪢|He is not here.|Él no está aquí.
+isn't|/ˈɪzənt/|íznt|no es (contracción)|Una _isla_ _no_: *no es* una isla.|🏝️🚫|It isn't hot.|No hace calor.
+aren't|/ɑrnt/|a:rnt|no son (contracción)|_Arre_ _no_: *no son* caballos.|🐎🚫|They aren't here.|Ellos no están aquí.
+are you|/ɑr ju/|a:r yu|¿eres tú?, ¿estás?|_Arre_ _tú_: ¿*eres tú*, caballo?|🐎❓|Are you ready?|¿Estás listo?
+is he|/ɪz hi/|iz ji:|¿es él?|_Is_ _ji_: ¿*es él* el que ríe?|😆❓|Is he your brother?|¿Es él tu hermano?
+is she|/ɪz ʃi/|iz shi:|¿es ella?|_Is_ _shi_: ¿*es ella* tu hermana?|👧❓|Is she a teacher?|¿Es ella profesora?
+where is|/wɛr ɪz/|uer iz|dónde está|En el _huerto_ ¿*dónde está* mi pala?|🌱❓|Where is my phone?|¿Dónde está mi celular?
+## l3 | To have (tener): presente | 🟩 | Tengo, tienes, tiene, tenemos, tienen.
+I have|/aɪ hæv/|ai jaev|yo tengo|Un _ay_ y un _haba_: *yo tengo* un haba.|😅🫘|I have a dog.|Tengo un perro.
+you have|/ju hæv/|yu jaev|tú tienes|_Yu_ _haba_: *tú tienes* un haba.|👉🫘|You have a car.|Tienes un auto.
+he has|/hi hæz/|ji: jaez|él tiene|_Ji_ _has_: *él tiene* las llaves.|😆🔑|He has a house.|Él tiene una casa.
+she has|/ʃi hæz/|shi: jaez|ella tiene|_Chi_ _has_: *ella tiene* un chal.|👧🧣|She has two children.|Ella tiene dos hijos.
+it has|/ɪt hæz/|it jaez|tiene (cosa)|_Ít_ _has_: *tiene* patas la mesa.|🪑🦵|It has four legs.|Tiene cuatro patas.
+we have|/wi hæv/|ui jaev|nosotros tenemos|_Ui_ _haba_: *tenemos* habas para todos.|🫘🫘🫘|We have time.|Tenemos tiempo.
+they have|/ðeɪ hæv/|dhei jaev|ellos tienen|_Dei_ _haba_: *ellos tienen* un campo de habas.|🌱🫘|They have a car.|Ellos tienen un auto.
+## l4 | To have: negativo y preguntas | 🔄 | No tengo, ¿tienes?
+I do not have|/aɪ du nɑt hæv/|ai du na:t jaev|no tengo|_Ay_ _du_ _nada_: *no tengo* nada.|😅🚫|I do not have time.|No tengo tiempo.
+he does not have|/hi dʌz nɑt hæv/|ji: daz na:t jaev|él no tiene|_Ji_ _das_ _nada_: *él no tiene* nada.|😆🚫|He does not have a car.|Él no tiene auto.
+do you have|/du ju hæv/|du yu jaev|¿tienes?|_Du_ _yu_: ¿*tienes* el haba?|🫘❓|Do you have a pen?|¿Tienes un lapicero?
+does she have|/dʌz ʃi hæv/|daz shi: jaev|¿ella tiene?|¿*Tiene* ella _daz_ (das) un chal?|🧣❓|Does she have a car?|¿Tiene ella un auto?
+have got|/hæv gɑt/|jaev ga:t|tener (informal)|_Haba_ _gato_: *tengo* un gato.|🫘🐈|I have got a cat.|Tengo un gato.
+## l5 | Can (poder) | 🟧 | Puedo, no puedo, ¿puedes?
+I can|/aɪ kæn/|ai kaen|yo puedo|Un _ay_ y una _lata_ (can): *yo puedo* abrir la lata.|🥫💪|I can swim.|Puedo nadar.
+you can|/ju kæn/|yu kaen|tú puedes|_Yu_ _can_: *tú puedes* abrir la lata.|🥫👉|You can come.|Puedes venir.
+he can|/hi kæn/|ji: kaen|él puede|_Ji_ _can_: *él puede* levantar la lata.|🥫😆|He can run.|Él puede correr.
+she can|/ʃi kæn/|shi: kaen|ella puede|_Chi_ _can_: *ella puede* abrir la lata.|🥫👧|She can sing.|Ella puede cantar.
+we can|/wi kæn/|ui kaen|nosotros podemos|_Ui_ _can_: *podemos* abrir todas las latas.|🥫🥫|We can help.|Podemos ayudar.
+they can|/ðeɪ kæn/|dhei kaen|ellos pueden|_Dei_ _can_: *pueden* cargar la lata.|🥫👥|They can play.|Ellos pueden jugar.
+I cannot|/aɪ ˈkænɑt/|ai káenat|no puedo|Un _ay_ _canasta_: *no puedo* con la canasta.|🧺😩|I cannot go.|No puedo ir.
+can't|/kænt/|kaent|no puede (contracción)|Una _canta_ (cantora) *no puede* cantar hoy.|🎤😷|I can't hear you.|No te oigo.
+can you|/kæn ju/|kaen yu|¿puedes?|_Can_ _yu_: ¿*puedes* abrir la lata?|🥫❓|Can you help me?|¿Puedes ayudarme?
+could|/kʊd/|kud|podría, pude|Un _cuy_ _d_: *podría* correr rápido, el cuy.|🐹💨|Could you help me?|¿Podrías ayudarme?
+can I|/kæn aɪ/|kaen ai|¿puedo yo?|_Can_ _ay_: ¿*puedo* abrir la lata?|🥫🙋|Can I come in?|¿Puedo pasar?
+## l6 | Otros auxiliares útiles | 🧰 | Deber, querer, ir a, haber.
+must|/mʌst/|mast|deber, tener que|Un _mosto_ de uva: *debes* probarlo.|🍇🍷|You must study.|Debes estudiar.
+should|/ʃʊd/|shud|debería|Un _chuño_ _d_: *deberías* comerlo.|🥔🍽️|You should rest.|Deberías descansar.
+will|/wɪl/|uil|futuro (voy a, haré)|_Wil_: *Willy* hará mañana su tarea.|🧑📚|I will call you.|Te llamaré.
+would|/wʊd/|uud|condicional (haría)|_Wuud_: *haría* madera (wood) con ese tronco.|🪵🔨|I would help you.|Yo te ayudaría.
+want to|/wɑnt tu/|ua:nt tu|querer (hacer algo)|_Guante_ _tú_: *quiero* tus guantes.|🧤🙏|I want to eat.|Quiero comer.
+going to|/ˈgoʊɪŋ tu/|góuing tu|ir a (futuro)|_Gol_ _in_ _tú_: *voy a* meter un gol.|⚽🥅|I am going to study.|Voy a estudiar.
+there is|/ðɛr ɪz/|dher iz|hay (singular)|_Der_ _is_: *hay* un derbi hoy.|🏇✅|There is a bank here.|Hay un banco aquí.
+there are|/ðɛr ɑr/|dher a:r|hay (plural)|_Der_ _arre_: *hay* caballos en el derbi.|🐎🐎|There are two cats.|Hay dos gatos.

@@ -1,0 +1,132 @@
+# module: m3 | Adjetivos y adverbios | 🎨 | #ff5fa2 | Describir y matizar: cómo es algo, cuánto, cuándo, dónde y de qué manera. | vocab
+## l1 | Valorar | ⭐ | Bueno, malo, mejor, grande y pequeño.
+good|/gʊd/|gud|bueno|Las obras de _Gaudí_ son tan *buenas* que todo el mundo hace cola para verlas.|🏛️👍|This is a good idea.|Esta es una buena idea.
+bad|/bæd/|baed|malo|Un _bate_ roto es *malo* para jugar béisbol.|⚾💔|The weather is bad today.|El clima está malo hoy.
+better|/ˈbɛtɚ/|béter|mejor|Con _betún_ mis zapatos quedan *mejor* que nuevos.|👞✨|My phone is better than yours.|Mi celular es mejor que el tuyo.
+worse|/wɝs/|uers|peor|La _guerra_ es *peor* que cualquier tormenta.|⛈️⚔️|The traffic is worse today.|El tráfico está peor hoy.
+best|/bɛst/|best|el mejor|La _bestia_ ganó el premio al *mejor* disfraz.|🐗🏆|She is my best friend.|Ella es mi mejor amiga.
+worst|/wɝst/|uerst|el peor|En ese _huerto_ nacieron los *peores* tomates del mundo.|🍅🤢|This is the worst day.|Este es el peor día.
+big|/bɪg/|big|grande|El _Big_ Ben es tan *grande* que se ve desde toda Londres.|🕰️🇬🇧|It is a big house.|Es una casa grande.
+small|/smɔl/|smo:l|pequeño|Un _esmoquin_ *pequeño* para un pingüino bebé.|🐧🤵|I have a small dog.|Tengo un perro pequeño.
+new|/nu/|nu:|nuevo|Un _ñu_ *nuevo* llegó al zoológico y todos fueron a verlo.|🦬🆕|I have a new phone.|Tengo un celular nuevo.
+old|/oʊld/|ould|viejo|Mi abuelo *viejo* sufre de _olvido_: ya no recuerda ni su edad.|👴🧠|This is an old book.|Este es un libro viejo.
+## l2 | Aspecto y estado | 💅 | Cómo se ve y cómo está algo.
+pretty|/ˈprɪti/|príti|bonito|Sobre el _pretil_ hay una flor muy *bonita*.|🌸🧱|You have a pretty dress.|Tienes un vestido bonito.
+beautiful|/ˈbjutəfəl/|biútiful|hermoso|Una _viudita_ vestida de gala se ve *hermosa*.|👰🌹|The view is beautiful.|La vista es hermosa.
+ugly|/ˈʌgli/|ágli|feo|Un _águila_ calva y despeinada es muy *fea*.|🦅😝|That building is ugly.|Ese edificio es feo.
+clean|/klin/|kli:n|limpio|La _clínica_ está *limpia* como un espejo.|🏥✨|My room is clean.|Mi cuarto está limpio.
+dirty|/ˈdɝti/|dérti|sucio|El helado se _derrite_ y deja todo *sucio*.|🍦🧼|My shoes are dirty.|Mis zapatos están sucios.
+hot|/hɑt/|ja:t|caliente|Bailo una _jota_ sobre un piso *caliente*.|💃🔥|The soup is hot.|La sopa está caliente.
+cold|/koʊld/|kould|frío|Una _colada_ *fría* en pleno invierno me congela la nariz.|🥤🥶|The water is cold.|El agua está fría.
+cheap|/tʃip/|chi:p|barato|Un paquete de _chips_ *barato* y crujiente.|🍟💰|This bag is cheap.|Esta bolsa es barata.
+expensive|/ɪkˈspɛnsɪv/|ikspénsiv|caro|Vivir a _expensas_ de los demás sale muy *caro*.|💸🏰|That car is expensive.|Ese auto es caro.
+full|/fʊl/|ful|lleno|_Fulano_ come hasta quedar *lleno* como un globo.|🎈🍽️|The bus is full.|El bus está lleno.
+## l3 | Carácter y estado de ánimo | 🧠 | Cómo es una persona y cómo se siente.
+smart|/smɑrt/|sma:rt|listo, inteligente|El más *listo* se compró un _smart_ para estacionar en cualquier hueco.|🚗🧠|She is very smart.|Ella es muy inteligente.
+intelligent|/ɪnˈtɛlədʒənt/|intélidyent|inteligente|Es casi igual: un perro _inteligente_ resuelve crucigramas con la pata.|🐕🧩|He is an intelligent student.|Él es un estudiante inteligente.
+stupid|/ˈstupəd/|stú:pid|estúpido, tonto|Es casi igual: quien mete la mano a la olla hirviendo hace algo _estúpido_.|🍲🖐️|That was a stupid mistake.|Ese fue un error tonto.
+capable|/ˈkeɪpəbəl/|kéipabl|capaz|Es casi igual: un robot _capaz_ de cocinar, bailar y enseñar inglés.|🤖🍳|He is capable of anything.|Él es capaz de todo.
+sure|/ʃʊr/|shur|seguro|Estoy *seguro* de que el _churro_ más grande es mío.|🥖😎|I am sure about it.|Estoy seguro de eso.
+interesting|/ˈɪntrəstɪŋ/|íntresting|interesante|Es casi igual: un libro _interesante_ que no puedes soltar ni para comer.|📚👀|It is an interesting book.|Es un libro interesante.
+easy|/ˈizi/|í:si|fácil|Mi tía _Isi_ lo hace todo *fácil*, hasta armar un mueble.|👩🪑|The test is easy.|El examen es fácil.
+difficult|/ˈdɪfɪkəlt/|dífikult|difícil|Es casi igual: escalar con las manos atadas es _difícil_.|🧗⛓️|English is not difficult.|El inglés no es difícil.
+free|/fri/|fri:|libre, gratis|Papas _fritas_ *gratis* para todos los que lleguen.|🍟🆓|The entrance is free.|La entrada es gratis.
+alone|/əˈloʊn/|elóun|solo|Un _alón_ de pollo *solo* en el plato, sin papas ni arroz.|🍗🍽️|I am alone at home.|Estoy solo en casa.
+funny|/ˈfʌni/|fáni|gracioso|Mi tía _Fanny_ es tan *graciosa* que hasta el gato se ríe.|👵😂|He is a funny man.|Él es un hombre gracioso.
+polite|/pəˈlaɪt/|poláit|educado|El _policía_ es muy *educado*: saluda con una reverencia.|👮🙇|The waiter is very polite.|El mozo es muy educado.
+nice|/naɪs/|nais|simpático, agradable|Un jugador de _naipes_ muy *simpático* reparte las cartas con una sonrisa.|🃏😊|She is a nice person.|Ella es una persona simpática.
+happy|/ˈhæpi/|jáepi|feliz|Un _jipi_ *feliz* baila descalzo bajo la lluvia.|☮️😄|I am happy today.|Hoy estoy feliz.
+sad|/sæd/|saed|triste|Tengo _sed_ y estoy muy *triste*: la botella está vacía.|🥤😢|Why are you sad?|¿Por qué estás triste?
+tired|/ˈtaɪɚd/|táierd|cansado|El camarero _tailandés_ está *cansado* de tanto servir.|🧑‍🍳😮‍💨|I am tired.|Estoy cansado.
+angry|/ˈæŋgri/|aéngri|enojado|Un _ángel_ _gris_ está *enojado* y sacude sus alas.|😇😠|My boss is angry.|Mi jefe está enojado.
+## l4 | Cuerpo y edad | 💪 | Joven, alto, fuerte, delgado, duro y blando.
+young|/jʌŋ/|yang|joven|Un _yanqui_ *joven* con gorra pasea por Lima.|🧢🧑|He is very young.|Él es muy joven.
+tall|/tɔl/|to:l|alto|Un _toldo_ *alto* cubre toda la plaza.|⛱️📏|My brother is tall.|Mi hermano es alto.
+short|/ʃɔrt/|sho:rt|bajo, corto|Es casi igual: un _short_ es un pantalón *corto*, para piernas al aire.|🩳🦵|She has short hair.|Ella tiene el pelo corto.
+strong|/strɔŋ/|stro:ng|fuerte|Un _estruendo_: el hombre *fuerte* rompió la pared de un puñetazo.|💥💪|He is very strong.|Él es muy fuerte.
+weak|/wik/|ui:k|débil|Un robot *débil* busca fuerzas dentro de _Wiki_pedia.|🤖📖|The coffee is weak.|El café está aguado.
+sick|/sɪk/|sik|enfermo|Tras un _ciclón_ de gripe quedé *enfermo* en cama.|🌪️🤒|My dog is sick.|Mi perro está enfermo.
+healthy|/ˈhɛlθi/|jélthi|sano|Un _helado_ de frutas es *sano* y delicioso.|🍨🍓|Fruit is healthy.|La fruta es sana.
+thin|/θɪn/|thin|fino, delgado|Una línea de _tinta_ muy *fina* recorre el papel.|🖋️📏|The paper is thin.|El papel es fino.
+slim|/slɪm/|slim|delgado|Con tantos _limones_ en la dieta quedé *delgado*.|🍋🧍|She is slim.|Ella es delgada.
+fat|/fæt/|faet|gordo|Un gato *gordo* se sube a la balanza: ¡_fatal_!|🐈⚖️|The cat is fat.|El gato está gordo.
+thick|/θɪk/|thik|grueso|Un _tiquete_ *grueso* como una frazada.|🎫🧣|It is a thick book.|Es un libro grueso.
+hard|/hɑrd/|ja:rd|duro, difícil|El _jardín_ tiene la tierra tan *dura* que la pala rebota.|🏡⛏️|The bed is hard.|La cama está dura.
+soft|/sɔft/|so:ft|blando, suave|Un _sofá_ *blando* se traga a quien se sienta.|🛋️☁️|The pillow is soft.|La almohada es suave.
+## l5 | Colores | 🌈 | Los colores básicos.
+white|/waɪt/|uait|blanco|Un tipo muy _guay_ con traje *blanco* camina sobre la nieve.|😎⚪|The wall is white.|La pared es blanca.
+black|/blæk/|blaek|negro|Un _bloque_ *negro* de carbón cae sobre la mesa.|⬛🪨|I have a black cat.|Tengo un gato negro.
+blue|/blu/|blu:|azul|Una _blusa_ *azul* flota sobre el mar.|👚🌊|The sky is blue.|El cielo es azul.
+red|/rɛd/|red|rojo|Una _red_ de pesca *roja* atrapa un tomate gigante.|🎣🍅|I like the red shirt.|Me gusta la camisa roja.
+green|/grin/|gri:n|verde|Un _gringo_ con sombrero *verde* se pierde en el bosque.|🧑‍🦰🌲|The grass is green.|El pasto es verde.
+yellow|/ˈjɛloʊ/|yélou|amarillo|Un cubo de _hielo_ pintado de *amarillo* flota en el vaso.|🧊🟡|The banana is yellow.|El plátano es amarillo.
+brown|/braʊn/|braun|marrón|Un _brownie_ de chocolate es *marrón* por dentro y por fuera.|🍫🟤|I have brown eyes.|Tengo ojos marrones.
+orange|/ˈɔrɪndʒ/|órindy|naranja|El río _Orinoco_ se tiñó de *naranja* con el atardecer.|🌅🟠|The sun is orange.|El sol es naranja.
+pink|/pɪŋk/|pingk|rosado|Un _pingüino_ *rosado* se desliza por el hielo.|🐧🩷|She has a pink bag.|Ella tiene una bolsa rosada.
+gray|/greɪ/|grei|gris|Una _grey_ de ovejas *grises* cruza la niebla.|🐑🌫️|It is a gray day.|Es un día gris.
+purple|/ˈpɝpəl/|pérpl|morado|Es casi igual a _púrpura_: el color *morado* de una uva madura.|🍇🟣|I like the purple flowers.|Me gustan las flores moradas.
+## l6 | Sí, no, siempre, nunca | ✅ | Responder y expresar frecuencia.
+yes|/jɛs/|yes|sí|Un _yeso_ dice *sí* con la cabeza.|🤕✅|Yes, I can.|Sí, puedo.
+no|/noʊ/|nou|no|Digo *no* y hago un _nudo_ con los brazos.|🙅🪢|No, thank you.|No, gracias.
+always|/ˈɔlweɪz/|o:lueiz|siempre|*Siempre* hay una _ola_ muy _guay_ en mi playa favorita.|🌊🏄|I always eat breakfast.|Siempre desayuno.
+never|/ˈnɛvɚ/|néver|nunca|*Nunca* abro la _nevera_ de noche porque me da miedo.|🧊😱|I never drink coffee.|Nunca tomo café.
+maybe|/ˈmeɪbi/|méibi|quizás|*Quizás* en _mayo_ nazca un _bebé_ en la familia.|📅👶|Maybe tomorrow.|Quizás mañana.
+sometimes|/ˈsʌmtaɪmz/|samtaimz|a veces|_Sam_ me visita *a veces* y siempre llega con un reloj nuevo.|🧑⌚|Sometimes I walk to work.|A veces camino al trabajo.
+often|/ˈɔfən/|o:fen|a menudo|Me hace una _ofensa_ *a menudo*, siempre a la misma hora.|😤⏰|I often read at night.|A menudo leo de noche.
+usually|/ˈjuʒuəli/|iú:zhuali|normalmente|Es casi igual a _usualmente_: lo que *normalmente* haces cada día.|📆🔁|I usually get up at six.|Normalmente me levanto a las seis.
+## l7 | Cantidad | 📊 | Mucho, poco, todo, nada, más y menos.
+very|/ˈvɛri/|véri|muy|Un cuento *muy* _verídico_: todo pasó de verdad.|📖💯|It is very good.|Es muy bueno.
+a lot|/ə ˈlɑt/|e la:t|mucho|Un camión lleno de _latas_: hay *mucho* para repartir.|🚚🥫|I have a lot of work.|Tengo mucho trabajo.
+a little|/ə ˈlɪtəl/|e lítl|un poco|Solo *un poco* de leche, no un _litro_ entero.|🥛🤏|I speak a little English.|Hablo un poco de inglés.
+enough|/ɪˈnʌf/|inaf|suficiente, bastante|Con una _nafta_ *suficiente* llego hasta el pueblo.|⛽🚗|That is enough.|Eso es suficiente.
+all|/ɔl/|o:l|todo, todos|¡_Olé_! *Todos* gritan en la plaza de toros.|🐂🙌|All my friends are here.|Todos mis amigos están aquí.
+nothing|/ˈnʌθɪŋ/|náthing|nada|Siento _náusea_ y no quiero *nada* de comer.|🤢🚫|I have nothing to say.|No tengo nada que decir.
+too|/tu/|tu:|demasiado, también|*También* _tú_ comes *demasiado* cuando hay torta.|🍰👉|It is too expensive.|Es demasiado caro.
+almost|/ˈɔlmoʊst/|o:lmoust|casi|*Casi* me duermo sobre la _almohada_ de tanto sueño.|😴🛏️|I am almost ready.|Casi estoy listo.
+more|/mɔr/|mo:r|más|*Más* _amor_, por favor, pero en una bandeja de plata.|💕🍽️|I want more water.|Quiero más agua.
+less|/lɛs/|les|menos|Con *menos* peso, menos _lesiones_ en la rodilla.|🦵⚖️|Eat less sugar.|Come menos azúcar.
+only|/ˈoʊnli/|óunli|solamente|*Solamente* _un lío_ más y me voy de la oficina.|🧑‍💼🚪|I have only one sol.|Solamente tengo un sol.
+some|/sʌm/|sam|algunos, un poco de|_Sam_ tiene *algunos* caramelos en el bolsillo.|🧑🍬|I have some questions.|Tengo algunas preguntas.
+none|/nʌn/|nan|ninguno|*Ninguno* sabe cantar _nanas_ al bebé.|👶🎶|None of them is here.|Ninguno de ellos está aquí.
+many|/ˈmɛni/|méni|muchos|En el _menú_ hay *muchos* platos peruanos.|📋🍲|There are many people.|Hay muchas personas.
+much|/mʌtʃ/|mach|mucho (cantidad)|Una _mancha_ enorme: *mucha* salsa cayó sobre mi camisa.|🍝👕|I do not have much time.|No tengo mucho tiempo.
+## l8 | Tiempo | ⏰ | Cuándo ocurre algo.
+now|/naʊ/|nau|ahora|*Ahora* zarpa la _nao_ rumbo al horizonte.|⛵🌅|I am busy now.|Ahora estoy ocupado.
+soon|/sun/|su:n|pronto|La campana _suena_ *pronto*: ya casi es hora.|🔔⏳|See you soon.|Nos vemos pronto.
+already|/ɔlˈrɛdi/|o:lrédi|ya|*Ya* di la vuelta _alrededor_ de la plaza tres veces.|🔄🏛️|I already ate.|Ya comí.
+before|/bɪˈfɔr/|bifó:r|antes|Siempre pido un _bife_ *antes* del postre.|🥩🍰|Wash your hands before eating.|Lávate las manos antes de comer.
+after|/ˈæftɚ/|áefter|después|Es casi igual al _after_ de las fiestas: lo que viene *después*.|🎉🌙|I study after dinner.|Estudio después de la cena.
+next|/nɛkst/|nekst|siguiente, próximo|El *siguiente* en la fila toma un _néctar_ de mango.|🥭🧍|The next bus is at six.|El siguiente bus es a las seis.
+while|/waɪl/|uail|mientras|*Mientras* camino por _Huaylas_ canto huaynos.|🏔️🎶|I read while I eat.|Leo mientras como.
+still|/stɪl/|stil|todavía, aún|*Todavía* tiene _estilo_ aunque el sombrero esté roto.|🎩😎|Are you still here?|¿Todavía estás aquí?
+early|/ˈɝli/|érli|temprano|_Erlinda_ se levanta *temprano* para ver salir el sol.|👩🌄|I get up early.|Me levanto temprano.
+late|/leɪt/|leit|tarde|Llegué *tarde* a clase por tomar un _latte_.|☕🏃|I am late.|Llego tarde.
+then|/ðɛn/|dhen|luego, entonces|*Luego* _denle_ las gracias al mozo.|🙏🧑‍🍳|First eat, then study.|Primero come, luego estudia.
+## l9 | Lugar | 📍 | Dónde está algo.
+here|/hɪr/|ji:r|aquí|La _jirafa_ está *aquí* a mi lado, mordiendo mi sombrero.|🦒🎩|Come here.|Ven aquí.
+there|/ðɛr/|dher|allí|El _derbi_ de caballos es *allí*, al fondo.|🏇👉|The bank is there.|El banco está allí.
+opposite|/ˈɑpəzɪt/|á:pozit|enfrente|Es casi igual a _opuesto_: lo que está *enfrente*, al otro lado de la calle.|🏪↔️🏪|The pharmacy is opposite the bank.|La farmacia está enfrente del banco.
+next to|/nɛkst tu/|nekst tu|junto a|Tomo _néctar_ y _tú_ estás *junto a* mí.|🥤🤝|Sit next to me.|Siéntate junto a mí.
+in front|/ɪn frʌnt/|in frant|delante|Pon la _frente_ *delante* para ver mejor.|🧑↗️|He is in front of me.|Él está delante de mí.
+behind|/bɪˈhaɪnd/|bijáind|detrás|El _bebé_ _Jaime_ se esconde *detrás* del sofá.|👶🛋️|The cat is behind the door.|El gato está detrás de la puerta.
+near|/nɪr/|ni:r|cerca|El _Nirvana_ está tan *cerca* que casi lo toco.|🧘✨|The school is near.|El colegio está cerca.
+far|/fɑr/|fa:r|lejos|El _faro_ está *lejos*, apenas lo veo.|🗼🔭|My house is far.|Mi casa está lejos.
+inside|/ɪnˈsaɪd/|insáid|dentro|Tengo _sed_ *dentro* (in): el desierto me secó la garganta.|🏜️🥵|The keys are inside.|Las llaves están dentro.
+outside|/ˌaʊtˈsaɪd/|autsáid|fuera|Mi _auto_ con _sed_ de gasolina espera *fuera*.|🚗⛽|Wait outside.|Espera fuera.
+on|/ɑn/|a:n|sobre, encima|_Don_ Pepe está sentado *encima* del tejado.|👴🏠|The book is on the table.|El libro está sobre la mesa.
+under|/ˈʌndɚ/|ánder|debajo|Un túnel pasa *debajo* de los _Andes_.|🚇⛰️|The cat is under the bed.|El gato está debajo de la cama.
+ahead|/əˈhɛd/|ejéd|adelante|Mueve el peón *adelante* en el _ajedrez_.|♟️➡️|Go ahead.|Adelante.
+back|/bæk/|baek|atrás|Qué _bacán_ mirar *atrás* y ver todo lo que avanzaste.|😎⬅️|Go back.|Regresa.
+up|/ʌp/|ap|arriba|Una _app_ aparece *arriba* de la pantalla.|📱⬆️|Look up.|Mira arriba.
+down|/daʊn/|daun|abajo|Las _donas_ están *abajo*, en el último estante.|🍩⬇️|Sit down.|Siéntate.
+## l10 | Modo | 🏁 | Cómo se hace algo.
+fast|/fæst/|faest|rápido|Es casi igual a _fast_ food: comida *rápida*.|🍔💨|He runs fast.|Él corre rápido.
+slow|/sloʊ/|slou|lento|Un _eslogan_ *lento* tarda un año en decirse.|🐌📣|The bus is slow.|El bus es lento.
+quickly|/ˈkwɪkli/|kuíkli|rápidamente|_Quico_ corre *rápidamente* hacia el helado.|🏃🍦|Eat quickly.|Come rápidamente.
+slowly|/ˈsloʊli/|slóuli|lentamente|Regla: muchos adverbios se forman con -ly, como -mente en español: slow + ly = slowly (lentamente).|🐢➡️|Speak slowly, please.|Habla despacio, por favor.
+well|/wɛl/|uel|bien|Algo que _huele_ rico sale *bien*.|🍲👃|You speak English well.|Hablas bien inglés.
+badly|/ˈbædli/|báedli|mal|Regla: bad + ly = badly (mal). El adjetivo se convierte en adverbio.|😖🎻|He sings badly.|Él canta mal.
+like|/laɪk/|laik|como|Un _laico_ se viste *como* cura para pasar desapercibido.|🧑⛪|He looks like his father.|Se parece a su padre.
+so|/soʊ/|sou|así, tan|Hace *tan* buen _sol_ que hasta el pingüino sonríe.|☀️🐧|It is so cold.|Hace tanto frío.
+together|/təˈgɛðɚ/|tegéder|juntos|Un _tejedor_ y su hijo van *juntos* al mercado.|🧶👨‍👦|We study together.|Estudiamos juntos.
+again|/əˈgɛn/|eguén|otra vez|_Eugenia_ lo hizo *otra vez* y le salió mejor.|👩🔁|Say it again.|Dilo otra vez.

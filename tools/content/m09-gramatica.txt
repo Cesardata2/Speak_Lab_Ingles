@@ -1,0 +1,90 @@
+# module: m9 | Gramática fundamental | 📐 | #8b5cf6 | Al final, lo justo y necesario. Como pide el libro: primero hablas, luego entiendes por qué funciona. | guia
+## l1 | Orden de la frase | 🧱 | En inglés el orden casi nunca cambia: sujeto, verbo, resto.
+>En español puedes decir "Come arroz Juan" o "Juan come arroz". En inglés el orden es fijo: quién hace la acción, qué hace, sobre qué.
+>h La fórmula
+>- Sujeto + Verbo + Complemento
+>- El sujeto casi nunca se omite: en español dices "Hablo inglés", en inglés siempre pones I.
+>ex I speak English. | Hablo inglés.
+>ex She eats rice. | Ella come arroz.
+>ex We study at night. | Estudiamos de noche.
+>h Truco
+>- Si tienes dudas, repite el patrón de las frases que ya conoces.
+## l2 | Presente simple | ⏺️ | Lo que haces siempre o normalmente.
+>Se usa para rutinas, hechos y costumbres. El verbo no cambia, salvo con he, she, it, que añaden una -s.
+>h Reglas
+>- I, you, we, they: el verbo queda igual (I work, they work).
+>- He, she, it: el verbo lleva -s (he works, she works).
+>- Verbos que terminan en -s, -sh, -ch, -x, -o: añaden -es (she watches, he goes).
+>- Verbos en consonante + y: cambian a -ies (she studies).
+>ex I work in Lima. | Trabajo en Lima.
+>ex She works in Lima. | Ella trabaja en Lima.
+>ex He studies at night. | Él estudia de noche.
+>h Negativo y pregunta
+>- Negativo: do not (don't) o does not (doesn't) + verbo sin -s.
+>- Pregunta: Do/Does + sujeto + verbo.
+>ex I do not eat meat. | No como carne.
+>ex Does she work here? | ¿Ella trabaja aquí?
+>ex Do you speak English? | ¿Hablas inglés?
+## l3 | Presente continuo | ▶️ | Lo que está pasando ahora mismo.
+>Se forma con to be (am, is, are) + verbo con -ing. Equivale a "estoy + gerundio".
+>h Fórmula
+>- I am + verbo-ing
+>- He, she, it is + verbo-ing
+>- You, we, they are + verbo-ing
+>ex I am studying English. | Estoy estudiando inglés.
+>ex She is eating lunch. | Ella está almorzando.
+>ex They are playing soccer. | Ellos están jugando fútbol.
+>h Ortografía
+>- Verbo que termina en e muda: pierde la e (make, making).
+>- Consonante-vocal-consonante corta: duplica la última (run, running).
+>h Negativo y pregunta
+>ex I am not working. | No estoy trabajando.
+>ex Are you studying? | ¿Estás estudiando?
+## l4 | Pasado simple | ⏪ | Lo que ya ocurrió.
+>Los verbos regulares añaden -ed (o -d). Los irregulares cambian de forma y hay que aprenderlos: ya conoces muchos del Módulo 1.
+>h Regulares
+>- work, worked; play, played; study, studied.
+>ex I worked yesterday. | Trabajé ayer.
+>ex She studied last night. | Ella estudió anoche.
+>h Irregulares frecuentes
+>- go, went; have, had; see, saw; eat, ate; buy, bought.
+>ex We went to Cusco. | Fuimos al Cusco.
+>ex He had a car. | Él tenía un auto.
+>h Negativo y pregunta
+>- Se usa did, y el verbo vuelve a su forma base.
+>ex I did not go. | No fui.
+>ex Did you eat? | ¿Comiste?
+## l5 | Futuro | ⏩ | Lo que va a pasar.
+>Hay dos formas fáciles: will + verbo (decisión espontánea o predicción) y be going to + verbo (plan ya decidido).
+>h Fórmulas
+>- will + verbo: I will help you.
+>- am/is/are going to + verbo: I am going to travel.
+>ex I will call you tomorrow. | Te llamaré mañana.
+>ex We are going to study tonight. | Vamos a estudiar esta noche.
+>ex It will rain tomorrow. | Mañana lloverá.
+>h Negativo y pregunta
+>ex I will not go. | No iré.
+>ex Will you come? | ¿Vendrás?
+## l6 | Preguntas | ❓ | Cómo preguntar sin equivocarte.
+>Si ya hay to be o un auxiliar (can, will), se invierte: auxiliar + sujeto. Si no hay, se usa do/does/did.
+>h Esquemas
+>- Con to be: Are you tired?
+>- Con can: Can you help me?
+>- Con do/does: Do you like coffee?
+>- Con palabra interrogativa: What do you want? Where is the bank?
+>ex Are you ready? | ¿Estás listo?
+>ex Where do you live? | ¿Dónde vives?
+>ex Why are you late? | ¿Por qué llegas tarde?
+## l7 | Plurales, genitivo y comparativos | ➕ | Más de uno, de quién es y más que.
+>h Plural
+>- Se añade -s (book, books); -es tras s, sh, ch, x (box, boxes); y cambia a -ies (city, cities).
+>- Irregulares: man, men; woman, women; child, children; foot, feet.
+>h Posesión con 's
+>- Se añade 's al poseedor: Maria's book (el libro de María).
+>h Comparativos
+>- Adjetivo corto + er + than: taller than, cheaper than.
+>- more + adjetivo largo + than: more expensive than.
+>- Superlativo: the + adjetivo + est, o the most + adjetivo largo.
+>ex My brother is taller than me. | Mi hermano es más alto que yo.
+>ex This is the most expensive car. | Este es el auto más caro.
+>ex It is Maria's phone. | Es el celular de María.

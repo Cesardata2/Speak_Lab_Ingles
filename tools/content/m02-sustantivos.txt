@@ -1,0 +1,359 @@
+# module: m2 | Sustantivos | 🏠 | #3fa7ff | Las cosas de tu mundo: viaje, casa, comida, cuerpo, ciudad, trabajo. El libro recomienda no memorizarlas todas de golpe: avanza por temas. | vocab
+## l1 | Aeropuerto y equipaje | 🧳 | Documentos, maletas y control.
+passport|/ˈpæspɔrt/|pá:sport|pasaporte|Es casi igual: el _pasaporte_ pasa por el _puerto_.|🛂⚓|Show your passport, please.|Muestre su pasaporte, por favor.
+customs|/ˈkʌstəmz/|kástomz|aduana|Declaras en la *aduana* una moto estilo _custom_.|🏍️🛃|I go through customs.|Paso por la aduana.
+luggage|/ˈlʌgɪdʒ/|lágidy|equipaje|Un _lagarto_ vago arrastra su *equipaje*.|🦎🧳|My luggage is heavy.|Mi equipaje está pesado.
+suitcase|/ˈsutkeɪs/|sú:tkeis|maleta|Un traje (_suit_) dentro de su caja (_case_): la *maleta*.|🧳🧀|I have one suitcase.|Tengo una maleta.
+bag|/bæg/|baeg|bolso, bolsa|Un _bagre_ cabe dentro de mi *bolso*.|👜🛋️|My bag is red.|Mi bolso es rojo.
+ticket|/ˈtɪkɪt/|tíkit|boleto, pasaje|Es casi igual: el _tiquete_ para entrar.|🎫✅|I buy a ticket.|Compro un pasaje.
+flight|/flaɪt/|flait|vuelo|En el *vuelo* la azafata _flirtea_ con los pasajeros.|✈️😘|My flight is at noon.|Mi vuelo es a mediodía.
+airport|/ˈɛrpɔrt/|é:rpo:rt|aeropuerto|Es casi igual: _aire_ y _puerto_ = *aeropuerto*.|✈️⚓|The airport is big.|El aeropuerto es grande.
+gate|/geɪt/|geit|puerta de embarque|Un _gato_ amable señala la *puerta* de embarque.|🐈🚪|Go to gate five.|Ve a la puerta cinco.
+passenger|/ˈpæsɪndʒɚ/|pásendyer|pasajero|Es casi igual: un _pasajero_ con su pase.|🧍🎫|The passenger is waiting.|El pasajero está esperando.
+pilot|/ˈpaɪlət/|páilot|piloto|Es casi igual: el _piloto_ en la cabina.|👨‍✈️✈️|The pilot is good.|El piloto es bueno.
+camera|/ˈkæmrə/|kámera|cámara|Es casi igual: una _cámara_ de fotos.|📷✨|I have a camera.|Tengo una cámara.
+laptop|/ˈlæptɑp/|láeptap|laptop|Una _lapa_ pegada a la *laptop* no la suelta.|💻🐚|My laptop is new.|Mi laptop es nueva.
+phone|/foʊn/|foun|teléfono|El _fon_ (foun) suena: *teléfono*.|📱📞|My phone is here.|Mi teléfono está aquí.
+charger|/ˈtʃɑrdʒɚ/|chá:rdyer|cargador|Un _charro_ vende un *cargador* de baterías.|🤠🔌|I need a charger.|Necesito un cargador.
+map|/mæp/|maep|mapa|Un _mapache_ perdido lee un *mapa*.|🗺️🦝|I need a map.|Necesito un mapa.
+money|/ˈmʌni/|máni|dinero|Un _mono_ roba el *dinero* de la caja.|🥜💰|I have no money.|No tengo dinero.
+## l2 | Transporte | 🚌 | Moverse por la ciudad y el país.
+car|/kɑr/|ka:r|auto, coche|Un *coche* muy caro conducido por un _carro_ elegante.|🚗🎩|I have a car.|Tengo un auto.
+bus|/bʌs/|bas|bus|Es casi igual: el _bus_.|🚌💨|The bus is late.|El bus llega tarde.
+taxi|/ˈtæksi/|táksi|taxi|Es casi igual: el _taxi_.|🚕🏙️|I take a taxi.|Tomo un taxi.
+train|/treɪn/|trein|tren|Es casi igual: el _tren_.|🚆🚉|The train is fast.|El tren es rápido.
+subway|/ˈsʌbweɪ/|sábuei|metro|El *metro* va _sub_ (bajo) el camino (_way_).|🚇⬇️|I take the subway.|Tomo el metro.
+plane|/pleɪn/|plein|avión|Un avión *planea*: es un _aeroplano_.|✈️☁️|The plane is big.|El avión es grande.
+ship|/ʃɪp/|ship|barco|Un *barco* _vikingo_ con forma de _chip_.|🚢🍟|The ship is big.|El barco es grande.
+boat|/boʊt/|bout|bote, barco pequeño|Un _bote_ (bout) pequeño: un *bote* en el lago.|🛶🌊|The boat is small.|El bote es pequeño.
+bicycle|/ˈbaɪsɪkəl/|báisikl|bicicleta|Es casi igual: la _bicicleta_.|🚲😊|I ride a bicycle.|Monto bicicleta.
+motorcycle|/ˈmoʊtɚsaɪkəl/|móuter-saikl|moto|Es casi igual: la _moto_.|🏍️💨|He has a motorcycle.|Él tiene una moto.
+truck|/trʌk/|trak|camión|Un _truco_ de magia: hace desaparecer un *camión*.|🚚🎩|The truck is red.|El camión es rojo.
+road|/roʊd/|roud|carretera|La *carretera* es una ruta para _rodar_.|🛣️🚗|The road is long.|La carretera es larga.
+street|/strit/|stri:t|calle|Una _estrella_ cae en la *calle*.|⭐🛣️|I live on this street.|Vivo en esta calle.
+way|/weɪ/|uei|camino, manera|Un _buey_ (way) tira de la carreta por el *camino*.|🛤️💃|This is the way.|Este es el camino.
+traffic|/ˈtræfɪk/|tráefik|tráfico|Es casi igual: el _tráfico_ no avanza.|🚗🚗🚗|The traffic is bad.|El tráfico está mal.
+stop|/stɑp/|sta:p|parada, alto|Es casi igual: _stop_ se entiende en todo el mundo.|🛑✋|The bus stop is here.|La parada del bus está aquí.
+station|/ˈsteɪʃən/|stéishon|estación|Es casi igual: una _estación_ de tren.|🚉🏛️|The station is near.|La estación está cerca.
+gas|/gæs/|gaes|gasolina|Es casi igual: el _gas_ de la gasolinera.|⛽🔥|I need gas.|Necesito gasolina.
+driver|/ˈdraɪvɚ/|dráiver|conductor|El *conductor* arregla el motor con un _draiver_ (destornillador).|🧑‍✈️🚗|The driver is polite.|El conductor es educado.
+corner|/ˈkɔrnɚ/|kó:rner|esquina|Un _cornudo_ en la *esquina* de la calle.|🦌🛣️|Turn at the corner.|Gira en la esquina.
+bridge|/brɪdʒ/|bridy|puente|Un _brioche_ gigante cruza el *puente*.|🥐🌉|The bridge is old.|El puente es viejo.
+## l3 | Hotel y alojamiento | 🏨 | Reservar, llegar y quedarte.
+hotel|/hoʊˈtɛl/|joutél|hotel|Es casi igual: el _hotel_.|🏨🛎️|The hotel is nice.|El hotel es bonito.
+room|/rum/|ru:m|habitación|En una *habitación* hay vacas _rumiando_.|🛏️🐄|My room is big.|Mi habitación es grande.
+key|/ki/|ki:|llave|Un gallo dice _kikiriki_ y expulsa una *llave*.|🐓🔑|I lost my key.|Perdí mi llave.
+reservation|/ˌrɛzɚˈveɪʃən/|rezervéishon|reserva|Es casi igual: una _reservación_ confirmada.|📅✅|I have a reservation.|Tengo una reserva.
+elevator|/ˈɛləveɪtɚ/|élevéiter|ascensor|Es casi igual: el _elevador_ sube y baja.|🛗⬆️|The elevator is broken.|El ascensor está malo.
+stairs|/stɛrz/|stérz|escaleras|Suben las *escaleras* con una gran _estera_.|🪜🧹|Take the stairs.|Sube por las escaleras.
+floor|/flɔr/|flo:r|piso, suelo|El *piso* de un edificio está lleno de _flores_.|🌸🏢|I live on the third floor.|Vivo en el tercer piso.
+hallway|/ˈhɔlweɪ/|jó:luei|pasillo|El *pasillo* es el camino (_way_) del _hall_.|🚪🚶|The hallway is long.|El pasillo es largo.
+reception|/rɪˈsɛpʃən/|risépshon|recepción|Es casi igual: la _recepción_ del hotel.|🛎️🧑‍💼|Go to reception.|Ve a recepción.
+towel|/ˈtaʊəl/|táuel|toalla|Alguien desciende de una _torre_ con *toallas* empalmadas.|🏰🛁|I need a towel.|Necesito una toalla.
+swimming pool|/ˈswɪmɪŋ pul/|suíming pu:l|piscina|Nadas (_swimming_) en la _pul_ (pool), como en el billar: *piscina*.|🏊🧥|The pool is cold.|La piscina está fría.
+beach|/bitʃ/|bi:ch|playa|Una _bicha_ (bicho) grande en la *playa*.|🏖️🐛|I love the beach.|Amo la playa.
+window|/ˈwɪndoʊ/|uíndou|ventana|Un _windsurf_ pasa frente a la *ventana*.|🏄🪟|Open the window.|Abre la ventana.
+door|/dɔr/|do:r|puerta|Una _dorada_ *puerta* de oro.|🚪✨|Close the door.|Cierra la puerta.
+wall|/wɔl/|uo:l|pared|Un _gol_ (uol) rebota contra la *pared*.|🧱🐦|The wall is white.|La pared es blanca.
+roof|/ruf/|ru:f|techo|Un perro ladra _ruf_ sobre el *techo*.|🏠🐕|The roof is red.|El techo es rojo.
+## l4 | Casa y salón | 🛋️ | Muebles y aparatos.
+house|/haʊs/|jaus|casa|Una _jaula_ grande es mi *casa*.|🏠🦜|My house is small.|Mi casa es pequeña.
+home|/hoʊm/|joum|hogar|Un _jum_ (humo) sale del *hogar*.|🏡💨|I am at home.|Estoy en casa.
+living room|/ˈlɪvɪŋ rum/|líving ru:m|sala|La *sala* es la habitación (_room_) donde se _vive_ (living).|🛋️📺|The living room is big.|La sala es grande.
+furniture|/ˈfɝnɪtʃɚ/|férnicher|muebles|Veo *muebles* culturistas muy _fornidos_.|💪🪑|The furniture is new.|Los muebles son nuevos.
+sofa|/ˈsoʊfə/|sófa|sofá|Es casi igual: el _sofá_.|🛋️😴|The sofa is soft.|El sofá es suave.
+chair|/tʃɛr/|cher|silla|Una *silla* baila _cha-cha-cha_.|🪑💃|Sit on the chair.|Siéntate en la silla.
+table|/ˈteɪbəl/|téibol|mesa|Una vieja _tabla_ pretende ser *mesa*.|🪵🍽️|The table is round.|La mesa es redonda.
+rug|/rʌg/|rag|alfombra|La *alfombra* voladora tiene _arrugas_.|🧞🧶|The rug is soft.|La alfombra es suave.
+television|/ˈtɛləvɪʒən/|télevizhon|televisión|Es casi igual: la _televisión_.|📺🍿|I watch television.|Veo televisión.
+radio|/ˈreɪdioʊ/|réidiou|radio|Es casi igual: la _radio_.|📻🎶|The radio is loud.|La radio está fuerte.
+lamp|/læmp/|laemp|lámpara|Es casi igual: la _lámpara_.|💡🛋️|Turn on the lamp.|Enciende la lámpara.
+clock|/klɑk/|kla:k|reloj de pared|Un _clac_ por cada segundo del *reloj*.|🕰️👏|The clock is slow.|El reloj va lento.
+picture|/ˈpɪktʃɚ/|píkcher|cuadro, foto|Un _pícaro_ pinta un *cuadro*.|🖼️🎨|I like this picture.|Me gusta este cuadro.
+mirror|/ˈmɪrɚ/|mírer|espejo|Un _mirador_ con un *espejo*.|🪞🔭|Look in the mirror.|Mírate en el espejo.
+shelf|/ʃɛlf/|shelf|estante|El _chelf_: un _chef_ guarda ollas en el *estante*.|👨‍🍳📚|The book is on the shelf.|El libro está en el estante.
+## l5 | Dormitorio y baño | 🛁 | Descanso e higiene.
+bedroom|/ˈbɛdrum/|bédru:m|dormitorio|_Bed_ (cama) + _room_ (habitación) = *dormitorio*.|🛏️🚪|My bedroom is quiet.|Mi dormitorio es tranquilo.
+bed|/bɛd/|bed|cama|Una _boda_ en una *cama* con muchas ovejas: _bee_ (bee).|🐑💒|The bed is soft.|La cama es suave.
+sheet|/ʃit/|shi:t|sábana|La veo a _ella_ (she) cubierta con una *sábana*.|👻🛏️|Change the sheets.|Cambia las sábanas.
+blanket|/ˈblæŋkɪt/|bláenkit|manta|Un oso polar _blanco_ se abriga con una *manta*.|🐻‍❄️🧣|I need a blanket.|Necesito una manta.
+pillow|/ˈpɪloʊ/|pílou|almohada|Una _pila_ de *almohadas* para dormir.|🔋🛌|I like this pillow.|Me gusta esta almohada.
+closet|/ˈklɑzət/|klá:set|armario|Un *armario* con forma de _corset_.|🚪👗|My clothes are in the closet.|Mi ropa está en el armario.
+curtain|/ˈkɝtn/|kértn|cortina|Es casi igual: _cortina_.|🪟🎭|Close the curtain.|Cierra la cortina.
+bathroom|/ˈbæθrum/|báezru:m|baño|_Bath_ (baño) + _room_ (habitación) = *baño*.|🛁🚪|The bathroom is clean.|El baño está limpio.
+toilet|/ˈtɔɪlət/|tóilet|inodoro, baño|Es casi igual: el _toilet_ en un restaurante.|🚽🧻|Where is the toilet?|¿Dónde está el inodoro?
+shower|/ˈʃaʊɚ/|sháuer|ducha|De una *ducha* sale una _soga_ en vez de agua.|🚿🪢|I take a shower.|Me doy una ducha.
+soap|/soʊp/|soup|jabón|Das *jabón* a los fideos de una _sopa_.|🧼🍜|I need soap.|Necesito jabón.
+sink|/sɪŋk/|sink|lavabo|Un _sinc_ (zinc) *lavabo* sin grifo.|🚰🪙|The sink is full.|El lavabo está lleno.
+toothbrush|/ˈtuθbrʌʃ/|tú:thbrash|cepillo de dientes|_Tooth_ (diente) + _brush_ (cepillo): *cepillo dental*.|🪥😁|I need a toothbrush.|Necesito un cepillo de dientes.
+toothpaste|/ˈtuθpeɪst/|tú:thpeist|pasta dental|_Tooth_ (diente) + _paste_ (pasta): *pasta dental*.|🦷🧴|I need toothpaste.|Necesito pasta dental.
+shampoo|/ʃæmˈpu/|shaempú:|champú|Es casi igual: el _champú_.|🧴💆|Use shampoo.|Usa champú.
+comb|/koʊm/|koum|peine|Un _coma_ de pelo con el *peine*.|💇🪮|I need a comb.|Necesito un peine.
+## l6 | Cocina y mesa | 🍳 | Aparatos, vajilla y cubiertos.
+kitchen|/ˈkɪtʃən/|kíchen|cocina (lugar)|En una *cocina* hay un _cochero_ muy cachas.|👨‍🍳💪|The kitchen is clean.|La cocina está limpia.
+stove|/stoʊv/|stouv|cocina (aparato)|Un _estofado_ en la *cocina* de gas.|🍲🔥|The stove is hot.|La cocina está caliente.
+oven|/ˈʌvən/|ávn|horno|Un _ovni_ aterriza dentro del *horno*.|🛸♨️|The oven is hot.|El horno está caliente.
+refrigerator|/rɪˈfrɪdʒəreɪtɚ/|rifrídyereiter|refrigerador|Es casi igual: el _refrigerador_.|🧊🥛|The refrigerator is full.|El refrigerador está lleno.
+microwave|/ˈmaɪkroʊweɪv/|máikrouweiv|microondas|_Micro_ (micro) + _wave_ (onda): *microondas*.|📡🍕|Use the microwave.|Usa el microondas.
+dishwasher|/ˈdɪʃwɑʃɚ/|díshwasher|lavavajillas|_Dish_ (plato) + _wash_ (lavar): *lavavajillas*.|🍽️🫧|The dishwasher is on.|El lavavajillas está encendido.
+plate|/pleɪt/|pleit|plato|Un _disco_ usado como *plato*: es _plato_ hondo.|🥏🍽️|The plate is clean.|El plato está limpio.
+bowl|/boʊl/|boul|tazón|Una _bola_ de helado en el *tazón*.|🍨🥣|A bowl of soup.|Un tazón de sopa.
+glass|/glæs/|glaes|vaso|Un *vaso* extremadamente brillante: _glaseado_.|🥛✨|A glass of water.|Un vaso de agua.
+cup|/kʌp/|kap|taza|Una *taza* es el premio del cuponazo: ¡ _cap_ ón al lotero!|🏆☕|A cup of tea.|Una taza de té.
+bottle|/ˈbɑtl/|bá:tl|botella|Una *botella* tiene un _bote_ en su interior.|🍾🥫|A bottle of water.|Una botella de agua.
+can|/kæn/|kaen|lata|Un _can_ (perro) muerde una *lata*.|🐕🥫|A can of soda.|Una lata de gaseosa.
+fork|/fɔrk/|fo:rk|tenedor|Una _horca_ para comer: el *tenedor*.|🔱🍝|I need a fork.|Necesito un tenedor.
+knife|/naɪf/|naif|cuchillo|El _naif_ (ingenuo) se corta con el *cuchillo*.|🔪🤕|Be careful with the knife.|Ten cuidado con el cuchillo.
+spoon|/spun/|spu:n|cuchara|Una _espuma_ en la *cuchara*.|🥄🫧|I need a spoon.|Necesito una cuchara.
+pot|/pɑt/|pa:t|olla|Un _pote_ de crema dentro de la *olla*.|🍲🧴|The pot is hot.|La olla está caliente.
+pan|/pæn/|paen|sartén|Fríes _pan_ en la *sartén*.|🍞🍳|The pan is hot.|La sartén está caliente.
+napkin|/ˈnæpkɪn/|náepkin|servilleta|Una _nap_ (siesta) sobre una *servilleta*.|😴🧻|I need a napkin.|Necesito una servilleta.
+## l7 | Frutas y verduras | 🍎 | Lo que compras en el mercado.
+fruit|/frut/|fru:t|fruta|Una _fruta_ (fru:t) jugosa: la *fruta*.|🍎🍌|I eat fruit every day.|Como fruta todos los días.
+apple|/ˈæpəl/|áepol|manzana|Una *manzana* con un solo _ápice_ de azúcar.|🍎👅|I eat an apple.|Como una manzana.
+banana|/bəˈnænə/|banána|plátano, banana|Es casi igual: la _banana_.|🍌🐒|I like bananas.|Me gustan las bananas.
+orange|/ˈɔrɪndʒ/|ó:rindy|naranja|El _Orinoco_ lleva *naranjas* río abajo.|🍊🌊|I drink orange juice.|Tomo jugo de naranja.
+grape|/greɪp/|greip|uva|Para la _gripe_ comes *uvas*.|🍇✊|The grapes are sweet.|Las uvas son dulces.
+lemon|/ˈlɛmən/|lémon|limón|Es casi igual: el _limón_.|🍋😝|I like lemon.|Me gusta el limón.
+strawberry|/ˈstrɔbɛri/|stró:beri|fresa|Una *fresa* y una _paja_ (straw) en el batido.|🍓😰|I like strawberries.|Me gustan las fresas.
+pineapple|/ˈpaɪnæpəl/|páinaepol|piña|Un _pino_ con una *piña* grande.|🌲🍍|Pineapple is sweet.|La piña es dulce.
+watermelon|/ˈwɔtɚmɛlən/|uó:ter-melon|sandía|_Water_ (agua) + _melón_: *sandía*.|💧🍉|I love watermelon.|Amo la sandía.
+peach|/pitʃ/|pi:ch|durazno|Un _pico_ picotea un *durazno*.|🍑🥤|The peach is soft.|El durazno es suave.
+pear|/pɛr/|per|pera|Es casi igual: la _pera_.|🍐😋|I eat a pear.|Como una pera.
+avocado|/ˌævəˈkɑdoʊ/|avoká:dou|palta, aguacate|Es casi igual: el _avocado_ (palta).|🥑🥗|I like avocado.|Me gusta la palta.
+vegetable|/ˈvɛdʒtəbəl/|védyetabl|verdura|Las *verduras* en _vez_ de carne: un _vegetal_.|🥦🥕|Eat your vegetables.|Come tus verduras.
+tomato|/təˈmeɪtoʊ/|tuméirou|tomate|Es casi igual: el _tomate_.|🍅🥗|I like tomatoes.|Me gustan los tomates.
+potato|/pəˈteɪtoʊ/|potéirou|papa|Es casi igual: la _patata_ (papa).|🥔🍟|I eat potatoes.|Como papas.
+onion|/ˈʌnjən/|ányon|cebolla|Una _unión_ de capas: la *cebolla* llora.|🧅😢|I cut an onion.|Corto una cebolla.
+carrot|/ˈkærət/|káerot|zanahoria|Un _carrito_ lleno de *zanahorias*.|🛒🥕|Rabbits eat carrots.|Los conejos comen zanahorias.
+lettuce|/ˈlɛtəs/|létis|lechuga|Doña _Leti_ vende *lechuga* fresca.|🥬🥗|I like lettuce.|Me gusta la lechuga.
+corn|/kɔrn/|ko:rn|maíz|Un _cuerno_ de *maíz*.|🌽🐂|Corn is yellow.|El maíz es amarillo.
+garlic|/ˈgɑrlɪk/|gá:rlik|ajo|Un _garlito_ con *ajo* para cazar vampiros.|🧄🧛|I use garlic.|Uso ajo.
+pepper|/ˈpɛpɚ/|péper|pimiento, pimienta|Un _pepero_ (Pepe) estornuda con la *pimienta*.|🌶️🤧|Add some pepper.|Añade un poco de pimienta.
+salt|/sɔlt/|so:lt|sal|Un _salto_ sobre la *sal*.|🧂🤸|Pass the salt.|Pásame la sal.
+sugar|/ˈʃʊgɚ/|shúger|azúcar|Un caballo _chúcaro_ come *azúcar*.|🍬😋|Coffee with sugar.|Café con azúcar.
+## l8 | Comida y bebida | 🍽️ | Platos, carnes y bebidas.
+food|/fud/|fu:d|comida|¡_Fu_, qué rica! Todos quieren la *comida*.|🍲😋|The food is good.|La comida es buena.
+breakfast|/ˈbrɛkfəst/|brékfast|desayuno|Rompes (_break_) el ayuno (_fast_) con el *desayuno*.|🔨🥞|I eat breakfast at seven.|Desayuno a las siete.
+lunch|/lʌntʃ/|lanch|almuerzo|El _lonche_ de las doce: el *almuerzo*.|🥪🕐|Lunch is at noon.|El almuerzo es a mediodía.
+dinner|/ˈdɪnɚ/|díner|cena|Un _dínamo_ de energía: la *cena* te recarga.|🍝🌙|Dinner is at eight.|La cena es a las ocho.
+bread|/brɛd/|bred|pan|Un _bred_ (brete, aprieto): sin *pan* estás en un brete.|🍞🥖|I eat bread.|Como pan.
+rice|/raɪs/|rais|arroz|El *arroz* nace de una _raíz_ (rais).|🍚🌱|I eat rice.|Como arroz.
+meat|/mit/|mi:t|carne|Un _mitin_ de *carne* asada.|🥩🔥|I like meat.|Me gusta la carne.
+chicken|/ˈtʃɪkən/|chíken|pollo|Un _chiquito_ come *pollo*.|🐔🍗|I eat chicken.|Como pollo.
+fish|/fɪʃ/|fish|pescado, pez|Un _fiche_ (ficha) *pez* en el agua.|🐟🎣|I eat fish.|Como pescado.
+egg|/ɛg/|eg|huevo|Un _egoísta_ guarda el *huevo*.|🥚🐔|I eat an egg.|Como un huevo.
+cheese|/tʃiz/|chi:z|queso|Un _chiste_ de *queso*: ¡say cheese!|🧀😁|I like cheese.|Me gusta el queso.
+milk|/mɪlk/|milk|leche|_Milk_ suena a _mil_: *leche* de mil vacas.|🥛🐄|I drink milk.|Tomo leche.
+butter|/ˈbʌtɚ/|báter|mantequilla|Una _bata_ manchada de *mantequilla*.|🧈🥼|Bread with butter.|Pan con mantequilla.
+soup|/sup/|su:p|sopa|Es casi igual: la _sopa_.|🍲🥄|The soup is hot.|La sopa está caliente.
+salad|/ˈsæləd/|sáelad|ensalada|Una _salada_ *ensalada*.|🥗🧂|I like salad.|Me gusta la ensalada.
+sandwich|/ˈsændwɪtʃ/|sáenduich|sándwich|Es casi igual: un _sándwich_.|🥪😋|I eat a sandwich.|Como un sándwich.
+pizza|/ˈpitsə/|pí:tsa|pizza|Es casi igual: la _pizza_.|🍕🇮🇹|I like pizza.|Me gusta la pizza.
+hamburger|/ˈhæmbɚgɚ/|jáemberger|hamburguesa|Es casi igual: la _hamburguesa_.|🍔🍟|I eat a hamburger.|Como una hamburguesa.
+cake|/keɪk/|keik|pastel, torta|Un _queque_ (keik): *torta* en Perú es queque.|🎂🕯️|Birthday cake.|Torta de cumpleaños.
+ice cream|/aɪs krim/|ais kri:m|helado|_Ice_ (hielo) + _cream_ (crema): *helado*.|🧊🍦|I like ice cream.|Me gusta el helado.
+tea|/ti/|ti:|té|Para tomar *té* necesitas la letra _T_.|🍵🔤|A cup of tea.|Una taza de té.
+juice|/dʒus/|dyu:s|jugo|Es casi igual: _jugo_ suena _dyus_.|🧃🍊|Orange juice.|Jugo de naranja.
+beer|/bɪr/|bi:r|cerveza|En el _bar_ sirven *cerveza*.|🍺🏠|A beer, please.|Una cerveza, por favor.
+wine|/waɪn/|uain|vino|Un _huaino_ (huayno) con *vino*.|🍷🎶|Red wine.|Vino tinto.
+## l9 | Ropa y accesorios | 👕 | Lo que te pones cada día.
+clothes|/kloʊðz/|klouz|ropa|Cada _clase_ cambio de *ropa*.|👕👖|I buy new clothes.|Compro ropa nueva.
+shirt|/ʃɝt/|shert|camisa|Un _chart_ (gráfico) estampado en la *camisa*.|👔😎|The shirt is blue.|La camisa es azul.
+pants|/pænts/|paents|pantalón|Los _pantis_ y el *pantalón* van juntos.|👖🩲|My pants are black.|Mi pantalón es negro.
+dress|/drɛs/|dres|vestido|Un *vestido* con _tres_ (dres) capas.|👗👸|She wears a dress.|Ella lleva un vestido.
+skirt|/skɝt/|skert|falda|Una *falda* _escurridiza_ se desliza.|👗💃|The skirt is short.|La falda es corta.
+jacket|/ˈdʒækət/|dyáeket|chaqueta|Es casi igual: la _chaqueta_ (jacket).|🧥🧣|Take your jacket.|Lleva tu chaqueta.
+coat|/koʊt/|kout|abrigo|Un _coto_ de caza con *abrigo*.|🧥🌨️|The coat is warm.|El abrigo es cálido.
+sweater|/ˈswɛtɚ/|suéter|suéter|Es casi igual: el _suéter_.|🧶🥶|I wear a sweater.|Llevo un suéter.
+shoes|/ʃuz/|shu:z|zapatos|Un _chuzo_ puntiagudo en el *zapato*.|👞👟|My shoes are new.|Mis zapatos son nuevos.
+socks|/sɑks/|sa:ks|calcetines|Un _saco_ lleno de *calcetines*.|🧦👜|I need socks.|Necesito calcetines.
+hat|/hæt/|jaet|sombrero|Un _jato_ (hato) de ovejas con *sombrero*.|🎩🐑|The hat is big.|El sombrero es grande.
+cap|/kæp/|kaep|gorra|Una _capa_ con *gorra*.|🧢🦸|I wear a cap.|Llevo una gorra.
+glasses|/ˈglæsɪz/|glásiz|lentes|Los *lentes* son dos _glass_ (cristales).|👓✨|I wear glasses.|Uso lentes.
+watch|/wɑtʃ/|ua:ch|reloj de pulsera|Un _guacho_ mira su *reloj*.|⌚👀|I have a watch.|Tengo un reloj.
+ring|/rɪŋ/|ring|anillo|Un _ring_ de boxeo con un *anillo* de campeón.|🥊💍|Nice ring.|Bonito anillo.
+umbrella|/ʌmˈbrɛlə/|ambréla|paraguas|Es casi igual: una _sombrilla_ (umbrella).|☂️🌧️|Take an umbrella.|Lleva un paraguas.
+belt|/bɛlt/|belt|cinturón|Un _bello_ *cinturón* de cuero.|👖🪢|I need a belt.|Necesito un cinturón.
+pocket|/ˈpɑkət/|pá:ket|bolsillo|Un _paquete_ en el *bolsillo*.|📦👖|The key is in my pocket.|La llave está en mi bolsillo.
+size|/saɪz/|saiz|talla, tamaño|Mi *talla* es _seis_ (saiz).|6️⃣👕|What size are you?|¿Qué talla eres?
+## l10 | El cuerpo | 🧍 | De la cabeza a los pies.
+body|/ˈbɑdi/|bá:di|cuerpo|Un _bodi_ (body) de gimnasia para el *cuerpo*.|🧍🤸|My body is tired.|Mi cuerpo está cansado.
+head|/hɛd/|jed|cabeza|Un _jedi_ (Jedi) con la *cabeza* grande.|🧙🗣️|My head hurts.|Me duele la cabeza.
+hair|/hɛr/|jer|pelo|Un _jersey_ de *pelo* tejido.|💇🌀|She has long hair.|Ella tiene el pelo largo.
+face|/feɪs/|feis|cara|Una _fez_ (fes) en la *cara*.|🙂🎩|He has a happy face.|Él tiene cara feliz.
+eye|/aɪ/|ai|ojo|¡_Ay_, mi *ojo*!|👁️😖|I have blue eyes.|Tengo ojos azules.
+ear|/ɪr/|i:r|oreja, oído|Para *oír* con la oreja, ¡_ir_ (i:r) cerquita!|👂🚶|I hear with my ears.|Oigo con mis oídos.
+nose|/noʊz/|nous|nariz|Un _nos_ (no se) toca la *nariz*.|👃🤷|My nose is red.|Mi nariz está roja.
+mouth|/maʊθ/|mauth|boca|Un _maullido_ (mau) sale de la *boca*.|👄🔨|Open your mouth.|Abre la boca.
+tooth|/tuθ/|tu:th|diente|_Tú_ (tu:) tienes un *diente* de oro.|🦷🐹|I brush my teeth.|Me cepillo los dientes.
+neck|/nɛk/|nek|cuello|Un _necio_ se rasca el *cuello*.|🦒🧣|My neck hurts.|Me duele el cuello.
+shoulder|/ˈʃoʊldɚ/|shóulder|hombro|Un _soldado_ carga en el *hombro*.|💂🧳|My shoulder hurts.|Me duele el hombro.
+arm|/ɑrm/|a:rm|brazo|Un _arma_ en el *brazo*.|🔫💪|My arm is strong.|Mi brazo es fuerte.
+hand|/hænd/|jaend|mano|En el _handball_ juegas con la *mano*.|🍉🤲|Wash your hands.|Lávate las manos.
+finger|/ˈfɪŋgɚ/|fínger|dedo|El *dedo* sirve para _fingir_ (finger).|☝️⚔️|Ten fingers.|Diez dedos.
+chest|/tʃɛst/|chest|pecho|Un _cofre_ (chest) en el *pecho*.|🧰❤️|He has a big chest.|Él tiene un pecho grande.
+back|/bæk/|baek|espalda|Un _bacán_ (bacán) con la *espalda* ancha.|😎🔙|My back hurts.|Me duele la espalda.
+stomach|/ˈstʌmək/|stámak|estómago|Es casi igual a _estómago_ (stámak).|🤰🍽️|My stomach hurts.|Me duele el estómago.
+leg|/lɛg/|leg|pierna|Un _lego_ de plástico en la *pierna*.|🦵🫘|My leg hurts.|Me duele la pierna.
+knee|/ni/|ni:|rodilla|Una _niña_ cae de *rodilla*.|👧🦵|My knee hurts.|Me duele la rodilla.
+foot|/fʊt/|fut|pie|El _fut_ (fútbol) se juega con el *pie*.|⚽🦶|My foot hurts.|Me duele el pie.
+heart|/hɑrt/|ja:rt|corazón|Estoy _harto_ (ja:rt) de tanto *corazón*.|❤️🥰|I have a big heart.|Tengo un gran corazón.
+skin|/skɪn/|skin|piel|La *piel* es mi _skin_ de videojuego.|🧴✋|My skin is dry.|Mi piel está seca.
+## l11 | Familia y personas | 👨‍👩‍👧 | Quién es quién.
+family|/ˈfæməli/|fáemli|familia|Es casi igual: la _familia_.|👨‍👩‍👧‍👦🏠|I love my family.|Amo a mi familia.
+mother|/ˈmʌðɚ/|mádher|madre|Es casi igual: la _madre_ (mádher).|👩🤱|My mother is kind.|Mi madre es amable.
+father|/ˈfɑðɚ/|fá:dher|padre|Es casi igual: el _padre_ (fa:dher).|👨🧔|My father works.|Mi padre trabaja.
+parents|/ˈpɛrənts/|pérents|padres|Es casi igual: los _parientes_ (padres).|👪🏠|My parents are home.|Mis padres están en casa.
+brother|/ˈbrʌðɚ/|bráder|hermano|Mi _bro_ (broder) es mi *hermano*.|👦🧵|I have a brother.|Tengo un hermano.
+sister|/ˈsɪstɚ/|síster|hermana|Una *hermana* siempre te _asiste_ (sister).|👧🔗|I have a sister.|Tengo una hermana.
+son|/sʌn/|san|hijo|Un _son_ (sonido): el *hijo* canta.|👦🎶|He is my son.|Él es mi hijo.
+daughter|/ˈdɔtɚ/|dó:ter|hija|Una _dota_ (dote) para la *hija*.|👧💍|She is my daughter.|Ella es mi hija.
+child|/tʃaɪld/|chaild|niño, niña|Un _chal_ (chaild) abriga al *niño*.|🧒🦺|The child is happy.|El niño está feliz.
+baby|/ˈbeɪbi/|béibi|bebé|Es casi igual: el _bebé_.|👶🍼|The baby is sleeping.|El bebé está durmiendo.
+grandmother|/ˈgrænmʌðɚ/|gráenmader|abuela|_Gran_ (grande) + _mother_ (madre): *abuela*.|👵💗|My grandmother is old.|Mi abuela es mayor.
+grandfather|/ˈgrænfɑðɚ/|gráenfa:der|abuelo|_Gran_ (grande) + _father_ (padre): *abuelo*.|👴💗|My grandfather is wise.|Mi abuelo es sabio.
+uncle|/ˈʌŋkəl/|ánkl|tío|Un _ancla_ de *tío* marinero.|⚓👨|My uncle is funny.|Mi tío es gracioso.
+aunt|/ænt/|aent|tía|Mi *tía* odia las _ants_ (hormigas).|🐜👩|My aunt is nice.|Mi tía es simpática.
+cousin|/ˈkʌzən/|kázn|primo, prima|Un _cosen_ (coser) *primo*: cose ropa.|🧵👦|My cousin is tall.|Mi primo es alto.
+husband|/ˈhʌzbənd/|jázbend|esposo|Mi *esposo* toca en una _banda_ (band).|🤵🎺|My husband is kind.|Mi esposo es amable.
+wife|/waɪf/|uaif|esposa|Mi *esposa* instaló el _wifi_ (uaif).|📶👰|My wife is smart.|Mi esposa es inteligente.
+friend|/frɛnd/|frend|amigo|Un _frente_ (frend): un amigo de *frente*.|🧑‍🤝‍🧑😀|He is my friend.|Él es mi amigo.
+boy|/bɔɪ/|boi|chico|Un _boya_ (buoy): un *chico* flota.|👦🛟|The boy is tall.|El chico es alto.
+girl|/gɝl/|guerl|chica|Una *chica* sabia: una _gurú_ (guerl).|👧🧘|The girl is smart.|La chica es inteligente.
+man|/mæn/|maen|hombre|Un _man_ (mano) *hombre*.|👨🤝|The man is tall.|El hombre es alto.
+woman|/ˈwʊmən/|uúmen|mujer|Una *mujer* come _guamas_ (uúmen).|👩🥒|The woman is smart.|La mujer es inteligente.
+people|/ˈpipəl/|pí:pol|gente|Un _pipol_: mucha *gente*.|👥🏙️|Many people are here.|Mucha gente está aquí.
+## l12 | Ciudad y lugares | 🏙️ | Dónde ir y qué hay.
+city|/ˈsɪti/|síti|ciudad|Un _sitio_ enorme con rascacielos: la *ciudad*.|🏙️📍|I live in the city.|Vivo en la ciudad.
+town|/taʊn/|taun|pueblo|Un _tonel_ de vino en la plaza del *pueblo*.|🏘️🛢️|The town is small.|El pueblo es pequeño.
+country|/ˈkʌntri/|kántri|país, campo|Un _cantante_ _country_ canta en el *campo*.|🤠🎸|Peru is a country.|Perú es un país.
+building|/ˈbɪldɪŋ/|bílding|edificio|Un _bíldin_: un _bulldozer_ levanta un *edificio*.|🏢🏗️|The building is tall.|El edificio es alto.
+office|/ˈɔfɪs/|ó:fis|oficina|Es casi igual: una _oficina_ (ofis).|🏢💼|I am at the office.|Estoy en la oficina.
+bank|/bæŋk/|baenk|banco|Es casi igual: el _banco_ guarda tu dinero.|🏦💰|The bank is closed.|El banco está cerrado.
+store|/stɔr/|sto:r|tienda|Una _estor_ (cortina) cuelga en la *tienda*.|🏪🪟|The store is open.|La tienda está abierta.
+supermarket|/ˈsupɚmɑrkɪt/|súper-ma:rket|supermercado|Es casi igual: el _supermercado_.|🛒🥫|I go to the supermarket.|Voy al supermercado.
+market|/ˈmɑrkɪt/|má:rket|mercado|Es casi igual: el _mercado_ (márket).|🍅🥬|The market is busy.|El mercado está lleno.
+restaurant|/ˈrɛstərɑnt/|réstorant|restaurante|Es casi igual: el _restaurante_.|🍽️🍷|The restaurant is good.|El restaurante es bueno.
+pharmacy|/ˈfɑrməsi/|fá:rmasi|farmacia|Es casi igual: la _farmacia_.|💊🏪|The pharmacy is near.|La farmacia está cerca.
+hospital|/ˈhɑspɪtl/|já:spitl|hospital|Es casi igual: el _hospital_ (já:spital).|🏥🚑|The hospital is big.|El hospital es grande.
+school|/skul/|sku:l|escuela|Es casi igual: la _escuela_ (skul).|🏫🎒|I go to school.|Voy a la escuela.
+university|/ˌjunəˈvɝsəti/|yunivérsiti|universidad|Es casi igual: la _universidad_.|🎓🏛️|I study at university.|Estudio en la universidad.
+church|/tʃɝtʃ/|cherch|iglesia|La *iglesia* está _cerca_ (cherch).|⛪🔔|The church is old.|La iglesia es antigua.
+park|/pɑrk/|pa:rk|parque|Es casi igual: el _parque_ (park).|🌳🛝|We walk in the park.|Caminamos en el parque.
+square|/skwɛr/|skuér|plaza, cuadrado|Una _escuadra_ dibuja la *plaza* cuadrada.|📐🏛️|The square is big.|La plaza es grande.
+museum|/mjuˈziəm/|miuzíam|museo|Es casi igual: el _museo_.|🏛️🖼️|The museum is open.|El museo está abierto.
+library|/ˈlaɪbrɛri/|láibreri|biblioteca|Una _liebre_ lee en la *biblioteca*.|🐇📚|I read in the library.|Leo en la biblioteca.
+cinema|/ˈsɪnəmə/|sínema|cine|Es casi igual: el _cinema_.|🎬🍿|Let us go to the cinema.|Vamos al cine.
+post office|/poʊst ˈɔfɪs/|poust ó:fis|correo|Un _poste_ y una _oficina_: el *correo*.|📮🏢|The post office is closed.|El correo está cerrado.
+police station|/pəˈlis ˈsteɪʃən/|polí:s stéishon|comisaría|La _policía_ en su _estación_: *comisaría*.|👮🏢|The police station is near.|La comisaría está cerca.
+## l13 | Naturaleza y clima | 🌤️ | Cielo, tierra y tiempo.
+sun|/sʌn/|san|sol|Un _son_ (canto) al *sol*.|☀️🎶|The sun is hot.|El sol está caliente.
+moon|/mun/|mu:n|luna|Una _moneda_ en la *luna*.|🪙🌙|The moon is big.|La luna es grande.
+star|/stɑr/|sta:r|estrella|Una *estrella* siempre _está_ (star) brillando.|⭐✨|I see a star.|Veo una estrella.
+sky|/skaɪ/|skai|cielo|Un _esquí_ cruza el *cielo*.|⛷️🌌|The sky is blue.|El cielo es azul.
+cloud|/klaʊd/|klaud|nube|Un _clown_ (payaso) salta sobre una *nube*.|☁️🔨|A big cloud.|Una nube grande.
+rain|/reɪn/|rein|lluvia|Un _reino_ (rein) bajo la *lluvia*.|👑🌧️|I like the rain.|Me gusta la lluvia.
+wind|/wɪnd/|uind|viento|Un _windsurf_ usa el *viento*.|🏄💨|The wind is strong.|El viento es fuerte.
+snow|/snoʊ/|snou|nieve|Un _esnob_ en la *nieve*.|🧐❄️|I like the snow.|Me gusta la nieve.
+weather|/ˈwɛðɚ/|uéder|clima|Un _guerrero_ (weder) combate el *clima*.|⚔️🌦️|The weather is nice.|El clima es agradable.
+storm|/stɔrm/|sto:rm|tormenta|La *tormenta* es un _estorbo_ (storm) para pasear.|⛈️⚡|The storm is strong.|La tormenta es fuerte.
+sea|/si/|si:|mar|Digo _sí_ (si:) y me lanzo al *mar*.|🌊✅|The sea is blue.|El mar es azul.
+river|/ˈrɪvɚ/|ríver|río|Un _rival_ (river) nada contra la corriente del *río*.|🏞️🎣|The river is long.|El río es largo.
+lake|/leɪk/|leik|lago|Doy _like_ (laik) a la foto del *lago*.|🏞️🥛|The lake is deep.|El lago es profundo.
+mountain|/ˈmaʊntn/|máuntn|montaña|Es casi igual: _montaña_ (maunten).|⛰️🧗|The mountain is high.|La montaña es alta.
+tree|/tri/|tri:|árbol|Un _tri_ (tres) *árboles* juntos.|🌳🌳🌳|The tree is tall.|El árbol es alto.
+flower|/ˈflaʊɚ/|fláuer|flor|Es casi igual: la _flor_ (flauer).|🌸🌼|The flower is red.|La flor es roja.
+grass|/græs/|graes|pasto|Las vacas engordan de _grasa_ (graes) con el *pasto*.|🌱🐄|The grass is green.|El pasto es verde.
+earth|/ɝθ/|erth|tierra|Un _erizo_ (erth) cava la *tierra*.|🦔🌍|The earth is round.|La tierra es redonda.
+fire|/ˈfaɪɚ/|fáier|fuego|Un _fuerte_ (fáier) arde en *fuego*.|🏰🔥|The fire is hot.|El fuego está caliente.
+## l14 | Animales | 🐾 | Domésticos y salvajes.
+animal|/ˈænəməl/|áenimal|animal|Es casi igual: el _animal_.|🐾🦁|I love animals.|Amo a los animales.
+dog|/dɔg/|do:g|perro|Un _dogo_ gigante: un *perro* enorme.|🐕🦴|I have a dog.|Tengo un perro.
+cat|/kæt/|kaet|gato|Mi *gato* se llama _Kat_ (kaet).|🐈⛑️|My cat is black.|Mi gato es negro.
+bird|/bɝd/|berd|pájaro|Un *pájaro* _verde_ (berd) canta en la rama.|🐦🟢|The bird sings.|El pájaro canta.
+horse|/hɔrs/|jo:rs|caballo|_Jorge_ (jo:rs) monta un *caballo*.|🐎💨|The horse is fast.|El caballo es rápido.
+cow|/kaʊ/|kau|vaca|La *vaca* se asusta y grita: ¡_cau_ (kau)!|🐄🛞|The cow gives milk.|La vaca da leche.
+pig|/pɪg/|pig|cerdo|Un _pigmeo_ (pig) cría un *cerdo*.|🐖🐦|The pig is fat.|El cerdo es gordo.
+sheep|/ʃip/|shi:p|oveja|Una *oveja* dentro de un _chip_ (shi:p) de computadora.|🐑🍟|The sheep is white.|La oveja es blanca.
+mouse|/maʊs/|maus|ratón|Un _mouse_ (maus): el *ratón* de la computadora.|🖱️🐭|The mouse is small.|El ratón es pequeño.
+rabbit|/ˈræbɪt/|ráebit|conejo|Un _rábano_ come el *conejo*.|🥕🐇|The rabbit is white.|El conejo es blanco.
+monkey|/ˈmʌŋki/|mánki|mono|Un *mono* con hábito de _monje_ (mánki) reza.|🐒🍌|The monkey is funny.|El mono es gracioso.
+lion|/ˈlaɪən/|láion|león|Es casi igual: el _león_ (laion).|🦁👑|The lion is strong.|El león es fuerte.
+tiger|/ˈtaɪgɚ/|táiger|tigre|Es casi igual: el _tigre_ (taiger).|🐯🔥|The tiger is fast.|El tigre es rápido.
+elephant|/ˈɛləfənt/|élefant|elefante|Es casi igual: el _elefante_.|🐘🐘|The elephant is big.|El elefante es grande.
+bear|/bɛr/|ber|oso|Un *oso* borracho entra en un _bar_ (ber).|🐻🍺|The bear is big.|El oso es grande.
+snake|/sneɪk/|sneik|serpiente|Una *serpiente* come un _snack_ (sneik).|🐍🍿|The snake is long.|La serpiente es larga.
+butterfly|/ˈbʌtɚflaɪ/|báterflai|mariposa|_Butter_ (mantequilla) + _fly_ (volar): *mariposa*.|🧈🦋|The butterfly is pretty.|La mariposa es bonita.
+## l15 | Trabajo y oficina | 💼 | Empleo, reuniones y negocios.
+work|/wɝk/|uerk|trabajo|Un _guerrero_ (uerk) en su *trabajo*.|⚔️💼|I go to work.|Voy al trabajo.
+job|/dʒɑb/|dya:b|empleo|Un _joven_ (dya:b) busca *empleo*.|💼🔍|I have a new job.|Tengo un empleo nuevo.
+company|/ˈkʌmpəni/|kámpani|empresa|Es casi igual: la _compañía_.|🏢🤝|I work at a company.|Trabajo en una empresa.
+boss|/bɔs/|bo:s|jefe|El *jefe* se perdió en el _bosque_ (bo:s).|🧑‍💼🌲|My boss is nice.|Mi jefe es amable.
+employee|/ɪmˈplɔɪi/|emplóii|empleado|Es casi igual: el _empleado_.|🧑‍💼✅|He is an employee.|Él es un empleado.
+client|/ˈklaɪənt/|kláient|cliente|Es casi igual: el _cliente_.|🧍🛍️|The client is here.|El cliente está aquí.
+meeting|/ˈmitɪŋ/|mí:ting|reunión|Un _mitin_ (miting): una *reunión* pública.|🗣️👥|I have a meeting.|Tengo una reunión.
+desk|/dɛsk/|desk|escritorio|El *escritorio* tiene un _disco_ (desk) y un lápiz.|🪑💻|The desk is clean.|El escritorio está limpio.
+computer|/kəmˈpjutɚ/|kompiú:ter|computadora|Es casi igual: el _computador_.|💻🖱️|I use a computer.|Uso una computadora.
+email|/ˈimeɪl/|í:meil|correo electrónico|Es casi igual: el _email_.|📧💌|I send an email.|Envío un correo.
+report|/rɪˈpɔrt/|ripó:rt|informe|Es casi igual: el _reporte_.|📄📊|I write a report.|Escribo un informe.
+project|/ˈprɑdʒɛkt/|prá:dyekt|proyecto|Es casi igual: el _proyecto_.|🏗️📐|The project is big.|El proyecto es grande.
+salary|/ˈsæləri/|sáelari|sueldo|Es casi igual: el _salario_.|💵📅|The salary is good.|El sueldo es bueno.
+business|/ˈbɪznəs/|bíznes|negocio|Es casi igual: el _bisne_ (negocio).|💼📈|I have a business.|Tengo un negocio.
+contract|/ˈkɑntrækt/|ká:ntraekt|contrato|Es casi igual: el _contrato_.|📃🖊️|I sign the contract.|Firmo el contrato.
+manager|/ˈmænɪdʒɚ/|máenidyer|gerente|Un _manager_ (mánager): *gerente* de _manos_.|🧑‍💼🤲|The manager is busy.|El gerente está ocupado.
+idea|/aɪˈdiə/|aidía|idea|Es casi igual: la _idea_ (aidía).|💡🧠|I have an idea.|Tengo una idea.
+problem|/ˈprɑbləm/|prá:blem|problema|Es casi igual: el _problema_.|⚠️🧩|I have a problem.|Tengo un problema.
+solution|/səˈluʃən/|solú:shon|solución|Es casi igual: la _solución_.|🧪✅|I have a solution.|Tengo una solución.
+## l16 | Estudio y tecnología | 📚 | Aprender, leer y conectarte.
+student|/ˈstudənt/|stú:dent|estudiante|Es casi igual: el _estudiante_.|🎓📚|I am a student.|Soy estudiante.
+teacher|/ˈtitʃɚ/|tí:cher|profesor|El *profesor* nos da un _tiquete_ (tícher) de salida.|🧑‍🏫✏️|My teacher is kind.|Mi profesor es amable.
+class|/klæs/|klaes|clase|Es casi igual: la _clase_ (klas).|🏫🪑|The class is at nine.|La clase es a las nueve.
+book|/bʊk/|buk|libro|Un _buque_ lleno de *libros*.|🚢📕|I read a book.|Leo un libro.
+notebook|/ˈnoʊtbʊk/|nóutbuk|cuaderno|_Note_ (nota) + _book_ (libro): *cuaderno*.|🗒️📕|I need a notebook.|Necesito un cuaderno.
+pen|/pɛn/|pen|lapicero|Una _pena_ (pen) que se acabó el *lapicero*.|🖊️😢|I need a pen.|Necesito un lapicero.
+pencil|/ˈpɛnsəl/|pénsil|lápiz|Un *lápiz* sirve para _pensar_ (pén-sil).|✏️🤔|I have a pencil.|Tengo un lápiz.
+paper|/ˈpeɪpɚ/|péiper|papel|Es casi igual: el _papel_ (péiper).|📄✂️|I need paper.|Necesito papel.
+word|/wɝd/|uerd|palabra|El _verbo_ (uerd) es una *palabra*.|💬🐑|Learn a new word.|Aprende una palabra nueva.
+sentence|/ˈsɛntns/|séntens|oración, frase|Es casi igual: la _sentencia_ (frase).|📝⚖️|Write a sentence.|Escribe una oración.
+question|/ˈkwɛstʃən/|kuéschon|pregunta|Es casi igual: la _cuestión_.|❓💬|I have a question.|Tengo una pregunta.
+answer|/ˈænsɚ/|áenser|respuesta|Un _ánsar_ (ganso) da la *respuesta*.|🪿✅|What is the answer?|¿Cuál es la respuesta?
+test|/tɛst/|test|examen|Es casi igual: el _test_.|📝😰|The test is hard.|El examen es difícil.
+homework|/ˈhoʊmwɝk/|jóumuerk|tarea|_Home_ (casa) + _work_ (trabajo): *tarea*.|🏠📝|I do my homework.|Hago mi tarea.
+language|/ˈlæŋgwɪdʒ/|láenguidy|idioma|Es casi igual: el _lenguaje_.|🗣️🌎|English is a language.|El inglés es un idioma.
+internet|/ˈɪntɚnɛt/|ínternet|internet|Es casi igual: el _internet_.|🌐📶|I use the internet.|Uso internet.
+screen|/skrin/|skri:n|pantalla|En la *pantalla* se _escribe_ (skri:n).|🖥️✍️|The screen is big.|La pantalla es grande.
+password|/ˈpæswɝd/|páeswerd|contraseña|_Pass_ (pasar) + _word_ (palabra): *contraseña*.|🔐🔑|My password is long.|Mi contraseña es larga.
+message|/ˈmɛsɪdʒ/|mésidy|mensaje|Es casi igual: el _mensaje_.|💬📱|I send a message.|Envío un mensaje.
+photo|/ˈfoʊtoʊ/|fóutou|foto|Es casi igual: la _foto_.|📸🖼️|I take a photo.|Tomo una foto.
+## l17 | Salud | 🩺 | Cuando algo duele.
+health|/hɛlθ/|jelth|salud|Un _helado_ de frutas es buena *salud*.|🍨💪|Health is important.|La salud es importante.
+doctor|/ˈdɑktɚ/|dá:kter|doctor|Es casi igual: el _doctor_.|👨‍⚕️🩺|The doctor is here.|El doctor está aquí.
+nurse|/nɝs/|ners|enfermera|La *enfermera* calma mis _nervios_ (ners).|👩‍⚕️💉|The nurse is kind.|La enfermera es amable.
+medicine|/ˈmɛdɪsɪn/|médisin|medicina|Es casi igual: la _medicina_.|💊🧪|Take your medicine.|Toma tu medicina.
+pain|/peɪn/|pein|dolor|Un _peine_ (pein) causa *dolor*.|💇😖|I have pain.|Tengo dolor.
+headache|/ˈhɛdeɪk/|jédeik|dolor de cabeza|_Head_ (cabeza) + _ache_ (dolor): *dolor de cabeza*.|🤕💥|I have a headache.|Tengo dolor de cabeza.
+fever|/ˈfivɚ/|fí:ver|fiebre|Es casi igual: la _fiebre_ (fiver).|🤒🌡️|I have a fever.|Tengo fiebre.
+cough|/kɔf/|ko:f|tos|Un _cof_ (cof cof): *tos*.|🤧🗣️|I have a cough.|Tengo tos.
+cold|/koʊld/|kould|resfriado|Un _cold_ (kuld): *resfriado*, helado.|🤧🥶|I have a cold.|Estoy resfriado.
+flu|/flu/|flu:|gripe|Es casi igual: la _flu_ (flu).|🤒🤧|I have the flu.|Tengo gripe.
+tablet|/ˈtæblət/|táeblet|pastilla|Una _tableta_: *pastilla*.|💊🔘|Take a tablet.|Toma una pastilla.
+appointment|/əˈpɔɪntmənt/|apóintment|cita|Es casi igual: el _apuntamiento_ (cita).|📅🩺|I have an appointment.|Tengo una cita.
+emergency|/ɪˈmɝdʒənsi/|imérdyensi|emergencia|Es casi igual: la _emergencia_.|🚨🚑|It is an emergency.|Es una emergencia.
+## l18 | Dinero, compras y tiempo libre | 🎮 | Pagar, comprar y divertirte.
+card|/kɑrd/|ka:rd|tarjeta|Una _carta_ (ka:rd) lleva tu *tarjeta*.|💳✉️|I pay by card.|Pago con tarjeta.
+cash|/kæʃ/|kaesh|efectivo|Un _cache_ (kaesh) de *efectivo* escondido.|💵📦|I pay in cash.|Pago en efectivo.
+sale|/seɪl/|seil|oferta|Con la _sal_ (seil) hay *oferta*: 2x1.|🧂🏷️|There is a sale.|Hay una oferta.
+change|/tʃeɪndʒ/|cheindy|cambio, vuelto|Un _chango_ (cheindy) me da el *vuelto*.|🪙🥒|Keep the change.|Quédate con el vuelto.
+gift|/gɪft/|guift|regalo|Un _gif_ animado como *regalo*.|🎁🖼️|This is a gift.|Esto es un regalo.
+game|/geɪm/|geim|juego|Un _gamer_ (geim) pasa horas en un *juego*.|🎮🕹️|I play a game.|Juego un juego.
+music|/ˈmjuzɪk/|miú:sik|música|Es casi igual: la _música_ (miúsik).|🎶🎧|I love music.|Amo la música.
+song|/sɔŋ/|so:ng|canción|Un _son_ (song): *canción* con son.|🎤🎶|I like this song.|Me gusta esta canción.
+movie|/ˈmuvi/|mú:vi|película|Un _móvil_ (movie): una *película* móvil.|🎬📱|I watch a movie.|Veo una película.
+party|/ˈpɑrti/|pá:rti|fiesta|Es casi igual: la _party_ (fiesta).|🎉🕺|The party is tonight.|La fiesta es esta noche.
+soccer|/ˈsɑkɚ/|sá:ker|fútbol|Un _soquete_ (sá:ker) sucio tras el *fútbol*.|⚽🧦|I play soccer.|Juego fútbol.
+ball|/bɔl/|bo:l|pelota|Una _bola_ (bo:l): la *pelota*.|⚽🥣|The ball is round.|La pelota es redonda.
+trip|/trɪp/|trip|viaje|Un *viaje* en bus te revuelve la _tripa_ (trip).|✈️🤰|I take a trip.|Hago un viaje.
+vacation|/veɪˈkeɪʃən/|veikéishon|vacaciones|Es casi igual: las _vacaciones_.|🏖️😎|I am on vacation.|Estoy de vacaciones.
+holiday|/ˈhɑlədeɪ/|já:lidei|feriado|Es casi igual: el _holiday_ (feriado).|🎊📆|Today is a holiday.|Hoy es feriado.
+birthday|/ˈbɝθdeɪ/|bérthdei|cumpleaños|_Birth_ (nacimiento) + _day_ (día): *cumpleaños*.|🎂🎈|Happy birthday!|¡Feliz cumpleaños!

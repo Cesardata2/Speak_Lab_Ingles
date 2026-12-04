@@ -1,0 +1,66 @@
+# module: m4 | Saludos, cortesía y preguntas | 👋 | #22b8a7 | Lo primero que dices al llegar, al pedir algo y al preguntar. | vocab
+## l1 | Saludos y despedidas | 👋 | Empezar y terminar una conversación.
+hello|/həˈloʊ/|jelóu|hola|Un _helado_ te saluda: *hola*, ¿quieres probarme?|🍦👋|Hello, how are you?|Hola, ¿cómo estás?
+hi|/haɪ/|jai|hola (informal)|Un _jaiba_ me dice *hola* con la tenaza.|🦀👋|Hi, John!|¡Hola, John!
+good morning|/gʊd ˈmɔrnɪŋ/|gud mó:rning|buenos días|Con _buen_ humor despiertas al sol: *buenos días*.|🌅😄|Good morning, teacher.|Buenos días, profesor.
+good afternoon|/gʊd ˌæftɚˈnun/|gud aefternún|buenas tardes|Después del almuerzo, un _after_ al mediodía: *buenas tardes*.|🌤️🍽️|Good afternoon, madam.|Buenas tardes, señora.
+good evening|/gʊd ˈivnɪŋ/|gud ívning|buenas noches (al llegar)|Un _evento_ empieza al caer la noche: *buenas noches* a todos.|🌆🎉|Good evening, everybody.|Buenas noches a todos.
+good night|/gʊd naɪt/|gud nait|buenas noches (al irse)|Un _nido_ cálido te dice *buenas noches* antes de dormir.|🪺😴|Good night, mom.|Buenas noches, mamá.
+goodbye|/ɡʊdˈbaɪ/|gudbái|adiós|Un _buey_ agita la cola y te dice *adiós* con un _bye_.|🐂👋|Goodbye, see you.|Adiós, nos vemos.
+bye|/baɪ/|bai|chao|Un _bayo_ (caballo) se va al galope: *chao*.|🐎👋|Bye, Mary!|¡Chao, Mary!
+see you later|/si ju ˈleɪtɚ/|si yu léiter|hasta luego|Nos vemos más _tarde_: _si_ _yu_ (tú) vuelves, *hasta luego*.|🕐🤝|See you later, friends.|Hasta luego, amigos.
+see you tomorrow|/si ju təˈmɑroʊ/|si yu tumárou|hasta mañana|Una _tomatera_ nueva crece *mañana*: nos vemos entonces.|🍅📆|See you tomorrow at nine.|Hasta mañana a las nueve.
+welcome|/ˈwɛlkəm/|uélkam|bienvenido|Una _alfombra_ de flores en la puerta te da la *bienvenida*.|🌺🚪|Welcome to Peru.|Bienvenido al Perú.
+## l2 | Cortesía | 🙏 | Pedir, agradecer y disculparse.
+please|/pliz/|pli:z|por favor|Una _plaza_ me pide *por favor* que no pise el césped.|🌳🙏|Water, please.|Agua, por favor.
+thank you|/θæŋk ju/|thaenk yu|gracias|Un _tanque_ lleno de gasolina: ¡*gracias*!|⛽🙏|Thank you very much.|Muchas gracias.
+thanks|/θæŋks/|thaenks|gracias (informal)|Versión corta de _thank you_: un _tanque_ pequeño, *gracias*.|🛢️🙏|Thanks, my friend.|Gracias, amigo.
+you are welcome|/ju ɑr ˈwɛlkəm/|yu a:r uélkam|de nada|Le dices al que te agradece: eres _bienvenido_, *de nada*, y le das la mano.|🤗🤝|You are welcome.|De nada.
+sorry|/ˈsɑri/|sá:ri|lo siento|Un _sari_ (vestido hindú) manchado: *lo siento*.|👗😞|Sorry, I am late.|Lo siento, llego tarde.
+excuse me|/ɪkˈskjuz mi/|ikskiús mi|disculpe, permiso|_Excusa_ _mí_: pido *permiso* para pasar entre la gente.|🚶🙇|Excuse me, where is the bathroom?|Disculpe, ¿dónde está el baño?
+pardon|/ˈpɑrdn/|pá:rdn|perdón, ¿cómo?|Es casi igual: _perdón_, no te escuché, ¿puedes repetir?|👂❓|Pardon? I did not hear.|¿Perdón? No escuché.
+cheers|/tʃɪrz/|chi:rz|salud (brindis)|Las copas hacen _chin-chin_ y todos dicen *salud*.|🥂🎉|Cheers, everyone!|¡Salud, a todos!
+congratulations|/kənˌgrætʃəˈleɪʃənz/|kongratchuléishonz|felicitaciones|Es casi igual: _congratulaciones_ con confeti en el cumpleaños.|🎊🎂|Congratulations on your job!|¡Felicitaciones por tu trabajo!
+## l3 | Presentarse | 🤝 | Nombre, origen y primeras frases.
+name|/neɪm/|neim|nombre|Un _neumático_ con tu *nombre* grabado.|🛞✍️|My name is Cesar.|Mi nombre es Cesar.
+nice to meet you|/naɪs tu mit ju/|nais tu mi:t yu|mucho gusto|Un _naipe_ en tu mano y un apretón: *mucho gusto* en conocerte.|🃏🤝|Nice to meet you.|Mucho gusto.
+how are you|/haʊ ɑr ju/|jau a:r yu|¿cómo estás?|El perro ladra _jau_ y te pregunta *¿cómo estás?*|🐕❓|Hi, how are you?|Hola, ¿cómo estás?
+I am fine|/aɪ æm faɪn/|ai aem fain|estoy bien|Un vino _fino_ me deja *bien*.|🍷😊|I am fine, thanks.|Estoy bien, gracias.
+and you|/ænd ju/|aend yu|¿y tú?|Al terminar tu respuesta devuelves la pregunta: _and you_, *¿y tú?*|🔁👉|I am fine, and you?|Estoy bien, ¿y tú?
+where are you from|/wɛr ɑr ju frʌm/|uer a:r yu fram|¿de dónde eres?|En el _huerto_ hay una _fruta_ rara: ¿*de dónde eres*?|🥕🍎|Where are you from?|¿De dónde eres?
+I am from Peru|/aɪ æm frʌm pəˈru/|ai aem fram perú|soy de Perú|Una _fruta_ jugosa que nació en el _Perú_: *soy de Perú*.|🇵🇪🍎|I am from Peru.|Soy de Perú.
+I do not understand|/aɪ du nɑt ˌʌndɚˈstænd/|ai du na:t anderstaend|no entiendo|Bajo un _estand_ ruidoso *no entiendo* nada de lo que dicen.|🔊🤷|Sorry, I do not understand.|Lo siento, no entiendo.
+I do not know|/aɪ du nɑt noʊ/|ai du na:t nou|no sé|Un _nudo_ en el cerebro: *no sé*.|🧠🪢|I do not know the answer.|No sé la respuesta.
+speak slowly|/spik ˈsloʊli/|spi:k slóuli|hable despacio|Un _speaker_ que habla *despacio* como una tortuga.|🔈🐢|Please speak slowly.|Por favor, hable despacio.
+## l4 | Preguntas básicas | ❓ | Las palabras con las que se interroga.
+what|/wʌt/|uat|qué|Un _guante_ extraño: ¿*qué* es eso?|🧤❓|What is this?|¿Qué es esto?
+who|/hu/|ju:|quién|El _uuu_ de la lechuza pregunta: ¿*quién* anda ahí?|🦉❓|Who is he?|¿Quién es él?
+where|/wɛr/|uer|dónde|El _huerto_: ¿*dónde* está mi tomate?|🍅❓|Where is the bank?|¿Dónde está el banco?
+when|/wɛn/|uen|cuándo|Se oye _güen_ día: ¿*cuándo* llega el bus?|🚌❓|When is the class?|¿Cuándo es la clase?
+why|/waɪ/|uai|por qué|El _wifi_ no funciona: ¿*por qué*?|📶❓|Why are you sad?|¿Por qué estás triste?
+how|/haʊ/|jau|cómo|El perro ladra _jau_: ¿*cómo* entró?|🐕❓|How do you say this?|¿Cómo se dice esto?
+which|/wɪtʃ/|uích|cuál|Una _bruja_ (witch) pregunta ¿*cuál* escoba?|🧙🧹|Which one do you want?|¿Cuál quieres?
+how much|/haʊ mʌtʃ/|jau mach|cuánto (precio)|El perro _jau_ pregunta ¿*cuánto* cuesta el hueso?|🐕🦴|How much is this?|¿Cuánto cuesta esto?
+how many|/haʊ ˈmɛni/|jau méni|cuántos|_Jau_, ¿*cuántos* _menús_ hay en la mesa?|🐕📋|How many people are there?|¿Cuántas personas hay?
+how old|/haʊ oʊld/|jau ould|qué edad|¿*Qué edad* tiene este perro _viejo_?|🐕👴|How old are you?|¿Cuántos años tienes?
+what time|/wʌt taɪm/|uat taim|qué hora|¿*Qué hora* es? Dime el _tiempo_ exacto.|⌚❓|What time is it?|¿Qué hora es?
+whose|/huz/|ju:z|de quién|Un _juez_ pregunta ¿de *quién* es esta bolsa?|⚖️👜|Whose bag is this?|¿De quién es esta bolsa?
+## l5 | Para sobrevivir | 🧭 | Frases que te sacan de apuros.
+help|/hɛlp/|jelp|ayuda|Un _helicóptero_ viene en tu *ayuda*.|🚁🆘|Help me, please.|Ayúdame, por favor.
+I need help|/aɪ nid hɛlp/|ai ni:d jelp|necesito ayuda|Un _nido_ vacío y un _helicóptero_: *necesito ayuda*.|🪺🚁|I need help with this.|Necesito ayuda con esto.
+where is the bathroom|/wɛr ɪz ðə ˈbæθrum/|uer iz dhe báezrum|dónde está el baño|En el _huerto_ busco el *baño* entre las plantas.|🌿🚽|Where is the bathroom?|¿Dónde está el baño?
+how do you say|/haʊ du ju seɪ/|jau du yu sei|cómo se dice|El perro ladra _jau_ y tú preguntas *cómo se dice* en inglés.|🐕💬|How do you say "gracias"?|¿Cómo se dice "gracias"?
+can you repeat|/kæn ju rɪˈpit/|kaen yu ripí:t|puede repetir|Un _repetidor_ de señal: ¿*puede repetir*?|📡🔁|Can you repeat, please?|¿Puede repetir, por favor?
+I am lost|/aɪ æm lɔst/|ai aem lo:st|estoy perdido|Un _langostino_ sin brújula está *perdido* en el desierto.|🦐🏜️|Excuse me, I am lost.|Disculpe, estoy perdido.
+call the police|/kɔl ðə pəˈlis/|ko:l dhe polí:s|llame a la policía|_Llámelo_ ya: *llame a la policía*.|👮📞|Call the police!|¡Llame a la policía!
+I am hungry|/aɪ æm ˈhʌŋgri/|ai aem jángri|tengo hambre|Un _hongo_ _gris_ da *hambre* de solo verlo.|🍄😋|I am hungry.|Tengo hambre.
+I am thirsty|/aɪ æm ˈθɝsti/|ai aem thérsti|tengo sed|Un cerezo seco pide agua: *tengo sed*, dice el _tirsti_ (sediento).|🍒🥵|I am thirsty.|Tengo sed.
+## l6 | Pedir en un restaurante | 🍽️ | Frases útiles a la mesa.
+I would like|/aɪ wʊd laɪk/|ai ud laik|quisiera|Con un _laico_ de rodillas pides: *quisiera* un café, por favor.|☕🙏|I would like a coffee.|Quisiera un café.
+I want|/aɪ wɑnt/|ai ua:nt|quiero|Se pone un _guante_ y dice: *quiero* guantes rojos.|🧤❤️|I want water.|Quiero agua.
+the menu|/ðə ˈmɛnju/|dhe ményu|el menú|Es casi igual: el _menú_ llega a la mesa.|📋🍽️|The menu, please.|El menú, por favor.
+the bill|/ðə bɪl/|dhe bil|la cuenta|Un mozo llamado _Bill_ trae *la cuenta* en una bandeja.|🧾🧑‍🍳|The bill, please.|La cuenta, por favor.
+a table for two|/ə ˈteɪbəl fɔr tu/|e téibl fo:r tu|una mesa para dos|Una _tabla_ servida _for_ _tú_ y yo: *una mesa para dos*.|🪑👫|A table for two, please.|Una mesa para dos, por favor.
+delicious|/dɪˈlɪʃəs/|dilíshos|delicioso|Es casi igual: una sopa _deliciosa_ que se acaba en un minuto.|🍲😋|The food is delicious.|La comida está deliciosa.
+water|/ˈwɔtɚ/|uó:ter|agua|Un _guaso_ toma *agua* del río.|🤠💧|A glass of water, please.|Un vaso de agua, por favor.
+coffee|/ˈkɔfi/|kó:fi|café|Es casi igual: _cofi_ suena a *café* caliente.|☕🔥|Coffee with milk, please.|Café con leche, por favor.

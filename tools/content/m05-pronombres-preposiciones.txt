@@ -1,0 +1,70 @@
+# module: m5 | Pronombres, artículos y preposiciones | 🧩 | #7c5cff | Las palabras pequeñas que pegan todas las demás. Son pocas y las usarás en cada frase. | vocab
+## l1 | Pronombres personales | 🙋 | Quién hace la acción.
+I|/aɪ/|ai|yo|Un _ay_ de dolor lo dice *yo*, que me pisé el pie.|🤕☝️|I am a student.|Yo soy estudiante.
+you|/ju/|yu|tú, usted, ustedes|Un _yugo_ para *ti*: tú cargas la yunta.|🐂👉|You are my friend.|Tú eres mi amigo.
+he|/hi/|ji:|él|_Ji-ji_ se ríe *él*, el chico de la esquina.|😆👦|He is tall.|Él es alto.
+she|/ʃi/|shi:|ella|Una _chica_ con chal: *ella* se pierde entre la gente.|👧🧣|She is my sister.|Ella es mi hermana.
+it|/ɪt/|it|eso, ello (cosa o animal)|Un _ítem_ de la lista: *eso*, no una persona.|📝👉|It is a dog.|Es un perro.
+we|/wi/|ui:|nosotros|_Guiños_ entre *nosotros* los amigos.|😉👫|We are friends.|Somos amigos.
+they|/ðeɪ/|dhei|ellos, ellas|_Dei_ (día) de campo: *ellos* se van todos juntos.|🧑‍🤝‍🧑🏕️|They are students.|Ellos son estudiantes.
+## l2 | Pronombres objeto | 🎯 | Quién recibe la acción.
+me|/mi/|mi:|me, a mí|_Mi_ nombre: todos me llaman a *mí*.|🙋📣|Give me the book.|Dame el libro.
+you (objeto)|/ju/|yu|te, a ti|El _yugo_ lo llevas puesto *tú*: te lo pusieron a ti.|🐂🙋|I love you.|Te quiero.
+him|/hɪm/|jim|lo, a él|Un _himno_ le cantan *a él* en su cumpleaños.|🎤🎂|I see him.|Lo veo a él.
+her|/hɝ/|jer|la, a ella|La _jerga_ es de *ella*: le habla a ella con apodos.|💬👩|I call her.|La llamo a ella.
+us|/ʌs/|as|nos, a nosotros|Con un _as_ de oros nos ganaron *a nosotros*.|🃏🧑‍🤝‍🧑|She helps us.|Ella nos ayuda.
+them|/ðɛm/|dhem|los, a ellos|Un _tema_ que reparto *a ellos*, a los dos.|📄👥|I know them.|Los conozco.
+## l3 | Posesivos | 🔑 | De quién es.
+my|/maɪ/|mai|mi, mis|Un _maíz_ es *mío*: mi maíz.|🌽🙋|This is my house.|Esta es mi casa.
+your|/jɔr/|yo:r|tu, tus, su|Una _yarda_ de tela es *tu* regalo.|🧵🎁|Where is your bag?|¿Dónde está tu bolsa?
+his|/hɪz/|jiz|su (de él)|El _hijo_ de él: *su* hijo, _jiz_.|👨👦|This is his car.|Este es su auto.
+her (posesivo)|/hɝ/|jer|su (de ella)|La _jerga_ es el idioma de *ella*: su jerga.|💬👩|That is her book.|Ese es su libro.
+its|/ɪts/|its|su (de cosa o animal)|Un _ítem_ pequeño y *su* sombra.|📝🌑|The dog wags its tail.|El perro mueve su cola.
+our|/aʊr/|auer|nuestro|_Auer_ (hacer) juntos *nuestro* trabajo.|🛠️👫|This is our school.|Este es nuestro colegio.
+their|/ðɛr/|dher|su (de ellos)|El _dérbi_ de *ellos* es el mejor de la ciudad.|🏇👥|That is their house.|Esa es su casa.
+mine|/maɪn/|main|mío|Un _minero_ dice: este oro es *mío*.|⛏️🥇|This bag is mine.|Esta bolsa es mía.
+yours|/jɔrz/|yo:rz|tuyo|Un _yoyó_ rosado es *tuyo*.|🪀🩷|The coffee is yours.|El café es tuyo.
+## l4 | Demostrativos | 👉 | Señalar: este, ese, aquel.
+this|/ðɪs/|dhis|este, esto|Mi _disco_: *este* que tengo en la mano.|💿🤲|This is my book.|Este es mi libro.
+that|/ðæt/|dhaet|ese, eso|Un _dado_ allá lejos: *eso* que ves.|🎲👉|That is my house.|Esa es mi casa.
+these|/ðiz/|dhi:z|estos|Los _dices_ (dados): *estos* que tengo aquí.|🎲🎲|These are my friends.|Estos son mis amigos.
+those|/ðoʊz/|dhouz|esos|Los _dos_ de allá: *esos*.|✌️👉|Those are my keys.|Esas son mis llaves.
+## l5 | Artículos y determinantes | 🔖 | El, la, un, algunos.
+the|/ðə/|dhe|el, la, los, las|Un _dedo_ señala *la* cosa concreta.|☝️🎯|The book is red.|El libro es rojo.
+a|/ə/|e|un, una|Una _e_ suave delante de consonante: *un* libro, *un* perro.|🔤🐕|A dog is here.|Un perro está aquí.
+an|/ən/|en|un, una (ante vocal)|Un _hen_ (gallina) ante vocal: *un* huevo.|🐔🥚|An apple a day.|Una manzana al día.
+some|/sʌm/|sam|algunos, un poco de|_Sam_ tiene *algunos* caramelos.|🧑🍬|I have some apples.|Tengo algunas manzanas.
+any|/ˈɛni/|éni|algún, ningún (en preguntas y negaciones)|Un _enano_ pregunta si hay *algún* caramelo.|🧙🍬|Do you have any money?|¿Tienes algo de dinero?
+no|/noʊ/|nou|ningún|Un _nudo_ cierra la puerta: *ningún* paso.|🪢🚪|I have no time.|No tengo tiempo.
+every|/ˈɛvri/|évri|cada, todo|_Eva_ y _Ricardo_ van *cada* día al parque.|👩🧑🌳|Every day I study.|Cada día estudio.
+each|/itʃ/|i:ch|cada uno|Un _ich_ (hi) para *cada uno* de los invitados.|👋👥|Each student has a book.|Cada estudiante tiene un libro.
+both|/boʊθ/|bouth|ambos|Un _bote_ con *ambos* remos.|🛶🛶|Both are good.|Ambos son buenos.
+other|/ˈʌðɚ/|ádher|otro|El _otro_ lado de la moneda: *otro* punto de vista.|🪙🔄|The other book is red.|El otro libro es rojo.
+another|/əˈnʌðɚ/|enádher|otro más|_Un_ _otro_ (an-other): *otro más*, por favor.|➕1️⃣|Give me another one.|Dame otro más.
+## l6 | Preposiciones | 📌 | Lugar, tiempo y relación.
+in|/ɪn/|in|en, dentro de|Un _inca_ vive *dentro* de la fortaleza.|🏯👤|I am in Lima.|Estoy en Lima.
+on|/ɑn/|a:n|sobre, encima|_Don_ Pepe sentado *encima* del tejado.|👴🏠|The book is on the table.|El libro está sobre la mesa.
+at|/æt/|aet|en (punto exacto)|Un _atún_ nadando *en* un punto exacto del mar.|🐟📍|I am at home.|Estoy en casa.
+to|/tu/|tu:|a, hacia|_Tú_ vas *hacia* la playa.|🏖️➡️|I go to school.|Voy al colegio.
+from|/frʌm/|fram|de, desde|Una _fruta_ que viene *desde* Arequipa.|🍎🏔️|I am from Peru.|Soy de Perú.
+for|/fɔr/|fo:r|para, por|Un _foro_ *para* todos.|🗣️👥|This is for you.|Esto es para ti.
+with|/wɪð/|uidh|con|Un _güiqui_ y un perro caminan *con* su dueño.|🧑🐕|I go with my friend.|Voy con mi amigo.
+without|/wɪˈðaʊt/|uidháut|sin|Un _guíaut_: sales de casa *sin* guía.|🧭🚫|Coffee without sugar.|Café sin azúcar.
+of|/ʌv/|av|de|Un _ave_ *de* paso.|🐦🧳|A cup of tea.|Una taza de té.
+about|/əˈbaʊt/|ebáut|sobre (tema), acerca de|Un _abuelo_ habla *acerca de* sus viajes.|👴🗺️|A book about Peru.|Un libro sobre Perú.
+by|/baɪ/|bai|por, junto a|Un _bailarín_ *junto a* la ventana.|💃🪟|I go by bus.|Voy en bus.
+between|/bɪˈtwin/|bituí:n|entre|_Bi_ y _tuin_ (gemelos): *entre* los dos.|👯📍|Sit between us.|Siéntate entre nosotros.
+through|/θru/|thru:|a través de|Un _tren_ pasa *a través de* el túnel.|🚆🕳️|We walk through the park.|Caminamos por el parque.
+during|/ˈdʊrɪŋ/|diuring|durante|Es casi igual: _durante_ la clase no se come.|🍎🚫|Do not talk during class.|No hables durante la clase.
+until|/ənˈtɪl/|antíl|hasta|Mi _tío_ trabaja *hasta* la noche.|👨🌙|Wait until six.|Espera hasta las seis.
+since|/sɪns/|sins|desde (un momento)|_Sin_ verte _desde_ entonces: *desde* 2020.|📆👀|I live here since 2020.|Vivo aquí desde 2020.
+against|/əˈgɛnst/|eguénst|contra|Un _ganso_ se apoya *contra* la pared.|🪿🧱|He leans against the wall.|Él se apoya contra la pared.
+## l7 | Conjunciones | 🔗 | Unir ideas y frases.
+and|/ænd/|aend|y|Un _ande_ (los Andes) *y* otro monte más.|⛰️➕⛰️|Bread and butter.|Pan y mantequilla.
+or|/ɔr/|o:r|o|Un _oro_ *o* plata: ¿cuál prefieres?|🥇🥈|Tea or coffee?|¿Té o café?
+but|/bʌt/|bat|pero|Un _bate_, *pero* sin pelota.|⚾🚫|I want it, but I cannot.|Lo quiero, pero no puedo.
+because|/bɪˈkɔz/|bikó:z|porque|Un _bicho_ _kosa_ (cosa): *porque* me pica.|🐛😖|I study because I want it.|Estudio porque quiero.
+if|/ɪf/|if|si (condición)|Suena a _efe_: la letra F; *si* llueve, me quedo.|🌧️🏠|If it rains, I stay.|Si llueve, me quedo.
+also|/ˈɔlsoʊ/|o:lsou|también|El _oso_ *también* quiere miel.|🐻🍯|I also like fish.|También me gusta el pescado.
+as|/æz/|aez|como, tan|Un _as_ de espadas, *tan* fuerte como un rey.|🃏⚔️|He is as tall as me.|Él es tan alto como yo.
+than|/ðæn/|dhaen|que (comparación)|_Dan_ es más alto *que* Tom.|📏🧑|He is taller than me.|Él es más alto que yo.

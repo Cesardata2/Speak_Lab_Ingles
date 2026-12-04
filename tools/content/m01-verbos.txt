@@ -1,0 +1,164 @@
+# module: m1 | Verbos | 🏃 | #ff6b57 | Los verbos son la mitad del idioma: con solo el infinitivo ya puedes comunicarte. | vocab
+# Formato: en | ipa | pronunciación Perú | español | asociación | emojis | ejemplo EN | ejemplo ES
+# Marcas en la asociación: *negrita* = palabra en español que quieres aprender; _subrayado_ = palabra que suena como la inglesa.
+## l1 | Los esenciales | 🧩 | Los verbos que más vas a usar. Con solo estos ya puedes armar frases tipo Tarzán.
+be|/bi/|bi:|ser, estar|Un _bíceps_ gigante se pregunta: ¿*ser* o *estar*? Se queda mirando el espejo.|💪🪞|I want to be happy.|Quiero ser feliz.
+have|/hæv/|jaev|tener, haber|*Tengo* en la mano un _jabón_ del tamaño de una sandía.|🤲🧼|I have a car.|Tengo un auto.
+there is|/ðɛr ɪz/|dher is|hay|*Hay* un caballo dormido en medio del _derbi_.|🐴😴🏁|There is a book here.|Aquí hay un libro.
+want|/wɑnt/|uánt|querer|Mi amigo _Juan_ siempre *quiere* una bola más de helado.|🍨🙋|I want water.|Quiero agua.
+wish|/wɪʃ/|uish|desear|Soplo la vela de mi torta y *deseo* un _güisqui_ en vez de gaseosa.|🎂🥃|I wish you luck.|Te deseo suerte.
+love|/lʌv/|lav|amar|*Amo* tanto a mi lavadora que la _lavo_ con perfume.|🧺💘|I love music.|Amo la música.
+help|/hɛlp/|jelp|ayudar|Para *ayudar* a un herido le echo _gel_ y grito pidiendo auxilio.|🆘🩹|Can you help me?|¿Puedes ayudarme?
+try|/traɪ/|trai|intentar|*Intento* ponerme un _traje_ dos tallas más chico.|👔😅|I try to run every day.|Intento correr todos los días.
+get|/gɛt/|guet|conseguir, obtener|*Consigo* un _gatito_ en la tienda de mascotas.|🐈🛍️|I get a ticket.|Consigo una entrada.
+ask for|/æsk fɔr/|aesk for|pedir|*Pedir* en un restaurante con cara de _asco_ no ayuda.|🍽️🤢|I ask for water.|Pido agua.
+need|/nid/|ni:d|necesitar|Un pajarito *necesita* un _nido_ con aire acondicionado.|🐦🪺|I need help.|Necesito ayuda.
+## l2 | Vida y salud | 🌱 | Nacer, crecer, sentir, curar.
+live|/lɪv/|liv|vivir|Mi tía _Livia_ quiere *vivir* cien años en la misma casa.|👵🏡|I live in Lima.|Vivo en Lima.
+be born|/bi bɔrn/|bi: born|nacer|Un _bebé_ *nace* y ya trae un _bono_ en la mano.|👶🎁|I was born in Peru.|Nací en el Perú.
+grow|/groʊ/|grou|crecer|Una planta *crece* tanto que toca la punta de una _grúa_.|🌱🏗️|Plants grow fast.|Las plantas crecen rápido.
+die|/daɪ/|dai|morir|Antes de *morir*, el viejo pidió un _día_ más para pescar.|🎣🌅|Flowers die in winter.|Las flores mueren en invierno.
+feel|/fil/|fi:l|sentir|En la _fila_ del banco *siento* que pasan las horas.|🏦⏳|I feel good.|Me siento bien.
+hurt|/hɝt/|jert|doler, lastimar|Un sonido de miles de _hertz_ me *duele* en el oído.|🎧😖|My head hurts.|Me duele la cabeza.
+cure|/kjʊr/|kiur|curar|El _cura_ del pueblo *cura* a los enfermos con agua bendita.|⛪💊|The doctor can cure you.|El doctor puede curarte.
+## l3 | Sentidos y comunicación | 👂 | Ver, oír, hablar, leer y escribir.
+see|/si/|si:|ver|Digo _sí_ muy fuerte cuando por fin *veo* el mar.|🌊👀|I see a bird.|Veo un pájaro.
+look|/lʊk/|luk|mirar|Para *mirar* con estilo hay que _lucir_ lentes nuevos.|👓✨|Look at me.|Mírame.
+hear|/hɪr/|ji:r|oír|Una _jirafa_ tiene las orejas tan altas que *oye* todo.|🦒👂|I hear music.|Oigo música.
+listen|/ˈlɪsən/|lísen|escuchar|_Lisa_ se pone audífonos gigantes para *escuchar* un solo susurro.|🎧🤫|Listen to me.|Escúchame.
+like|/laɪk/|laik|gustar|Un _laico_ vestido de cura le da *me gusta* a todo lo que ve.|👍⛪|I like pizza.|Me gusta la pizza.
+touch|/tʌtʃ/|tach|tocar|Al *tocar* el _tacho_ de basura se me llena la mano de salsa.|🗑️✋|Don't touch it.|No lo toques.
+smell|/smɛl/|smel|oler|Mi nariz *huele* el _esmalte_ de uñas desde la otra cuadra.|💅👃|I smell flowers.|Huelo flores.
+speak|/spik/|spi:k|hablar|Un loro con una _espiga_ en el pico *habla* sin parar.|🦜🌾|I speak English.|Hablo inglés.
+say|/seɪ/|sei|decir|Solo sé *decir* un número: el _seis_.|6️⃣💬|Say hello.|Di hola.
+read|/rid/|ri:d|leer|Es _ridículo_ *leer* un libro al revés, pero lo hago.|📖🙃|I read a book.|Leo un libro.
+write|/raɪt/|rait|escribir|Con un _rayito_ de luz *escribo* mi nombre en la pared.|✍️⚡|I write a letter.|Escribo una carta.
+erase|/ɪˈreɪs/|iréis|borrar|Un profesor pregunta: ¿_iréis_ a clase? Y *borra* la pizarra con furia.|🧽⬛|Erase the board.|Borra la pizarra.
+sign|/saɪn/|sain|firmar|En el _cine_ un actor *firma* autógrafos hasta en las butacas.|🎬✍️|Sign here.|Firma aquí.
+## l4 | Hacer y construir | 🛠️ | Poder, hacer, trabajar, construir y destruir.
+can|/kæn/|kaen|poder|Un _can_ (perro) fortachón *puede* levantar un auto con los dientes.|🐕🚗|I can swim.|Puedo nadar.
+do|/du/|du:|hacer|Un _dúo_ de payasos *hace* trucos con diez pelotas.|🤹🎪|I do my homework.|Hago mi tarea.
+work|/wɝk/|uerk|trabajar, funcionar|Mi oficina entera *trabaja* dentro de un _Word_ gigante.|💻🏢|I work in an office.|Trabajo en una oficina.
+make|/meɪk/|meik|hacer, fabricar|*Fabrico* en mi cocina todo mi _make-up_ (maquillaje).|💄🏭|I make coffee.|Preparo café.
+build|/bɪld/|bild|construir|_Bil_, el albañil, *construye* un castillo de ladrillos.|👷🏰|They build houses.|Ellos construyen casas.
+demolish|/dɪˈmɑlɪʃ/|dimá:lish|demoler, derribar|Es casi igual a *demoler*: una bola de acero *derriba* un edificio de un golpe.|🏚️💥|They demolish the old house.|Derriban la casa vieja.
+eliminate|/ɪˈlɪməˌneɪt/|ilímineit|eliminar|Un _eliminador_ de moscas *elimina* a todas las moscas de la cocina.|🪰❌|Eliminate the mistake.|Elimina el error.
+fill|/fɪl/|fil|llenar|*Lleno* el vaso hasta el _filo_ y lo cargo sin derramar.|🥛😬|Fill the glass.|Llena el vaso.
+empty|/ˈɛmpti/|émpti|vaciar|_Empujo_ un barril para *vaciarlo* en el río.|🛢️🌊|Empty the bag.|Vacía la bolsa.
+## l5 | La mente | 🧠 | Pensar, saber, recordar, estudiar, aprender y enseñar.
+think|/θɪŋk/|thíngk|pensar|*Pienso* qué haría si ganara la _Tinka_ (la lotería peruana).|🎰🤔|I think so.|Pienso que sí.
+imagine|/ɪˈmædʒɪn/|imádyin|imaginar|*Imagino* un _imán_ gigante atrayendo a mi gato.|🧲🐈|Imagine a big house.|Imagina una casa grande.
+believe|/bɪˈliv/|bilí:v|creer|*Creo* que mi _bebé_ _vive_ para siempre.|🙏👶|I believe you.|Te creo.
+know|/noʊ/|nou|saber, conocer|Un sabio dice "¡_No_!" cuando le preguntan si *sabe* todo.|🧙🧠|I know the answer.|Sé la respuesta.
+meet|/mit/|mi:t|conocer (a alguien)|Todo el mundo quiere *conocer* a su _mito_ favorito.|🗿🤝|Nice to meet you.|Gusto en conocerte.
+remember|/rɪˈmɛmbɚ/|rimémber|recordar|Un _remero_ miembro del club *recuerda* su primera regata.|🚣🧠|I remember you.|Te recuerdo.
+forget|/fɚˈɡɛt/|forguét|olvidar|*Olvidé* el _forro_ de mi guitarra en un taxi.|🎸🚕|Don't forget me.|No me olvides.
+study|/ˈstʌdi/|stádi|estudiar|Dentro de un _estadio_ vacío es donde mejor *estudio*.|🏟️📚|I study at night.|Estudio de noche.
+pay attention|/peɪ əˈtɛnʃən/|pei aténshon|prestar atención|Un _peine_ gigante exige que le *presten atención*.|💈👀|Pay attention, please.|Presta atención, por favor.
+understand|/ˌʌndɚˈstænd/|anderstáend|comprender, entender|En los _Andes_ hay un _stand_ donde por fin *comprendo* el quechua.|⛰️🎪|I understand you.|Te entiendo.
+learn|/lɝn/|lern|aprender|Un _lerdo_ *aprende* despacio, pero no se le olvida nada.|🐢📘|I learn English.|Aprendo inglés.
+memorize|/ˈmɛməˌraɪz/|mémoraiz|memorizar|Mi _memoria_ es tan grande que *memoriza* un diccionario entero.|🧠📚|Memorize ten words.|Memoriza diez palabras.
+teach|/titʃ/|ti:ch|enseñar|Mi _tía_ *enseña* matemáticas con una _tiza_ enorme.|👩‍🏫✏️|I teach English.|Enseño inglés.
+explain|/ɪkˈspleɪn/|iksplein|explicar|Para *explicar* mi plan necesito una _explanada_ entera.|🗣️📐|Explain it, please.|Explícalo, por favor.
+be right|/bi raɪt/|bi: rait|tener razón, acertar|Un _bebé_ lanza un _rayo_ y *acierta* en el blanco.|👶🎯|You are right.|Tienes razón.
+be wrong|/bi rɔŋ/|bi: rong|equivocarse|*Me equivoco* y me pongo a gritar hasta quedar _ronco_.|🙈😮|I am wrong.|Estoy equivocado.
+## l6 | Ir y venir | 🚪 | Ir, llegar, volver, entrar y salir.
+go|/goʊ/|gou|ir|Mi perro dice _guau_ y *se va* de paseo solito.|🐕🚶|I go to school.|Voy al colegio.
+arrive|/əˈraɪv/|eráiv|llegar|Un barco *llega* al puerto: *llegar* es _arribar_.|🚢⚓|I arrive at six.|Llego a las seis.
+return|/rɪˈtɝn/|ritérn|volver, devolver|Un _retorno_ en la autopista me obliga a *volver* y *devolver* el auto.|🔁🚗|I return home.|Vuelvo a casa.
+come|/kʌm/|kam|venir|*Vienes* corriendo hacia mi _cama_ con la almohada.|🏃🛏️|Come here.|Ven aquí.
+go in|/goʊ ɪn/|gou in|entrar|Mi perro dice _guau_ y *entra* por la puerta (in = adentro).|🐕🚪|Go in, please.|Entra, por favor.
+go out|/goʊ aʊt/|gou aut|salir|Mi perro dice _guau_ y *sale* corriendo hacia el _auto_ (out = afuera).|🐕🚗|Let's go out.|Salgamos.
+take out|/teɪk aʊt/|teik aut|sacar|Con pinzas *saco* un _taco_ del horno (out = afuera).|🌮🔥|Take out the trash.|Saca la basura.
+## l7 | Moverse | 🏃 | Caminar, correr, cruzar, viajar, subir y bajar.
+walk|/wɔk/|uo:k|caminar, andar|*Camino* por la calle sosteniendo un _wok_ humeante.|🥘🚶|I walk to school.|Camino al colegio.
+run|/rʌn/|ran|correr|Una _rana_ *corre* una maratón con zapatillas.|🐸🏃|I run every day.|Corro todos los días.
+jump|/dʒʌmp/|dyamp|saltar|Un _jamón_ gigante *salta* sobre un trampolín.|🍖🤸|Jump high!|¡Salta alto!
+dance|/dæns/|daens|bailar|Cien elefantes *bailan* una _danza_ al mismo tiempo.|🐘💃|I dance salsa.|Bailo salsa.
+stop|/stɑp/|sta:p|parar|Un caballo *para* en seco frente a una señal de _stop_.|🛑🐴|Stop here.|Para aquí.
+wait|/weɪt/|ueit|esperar|Un tipo muy _guay_ *espera* el bus con lentes de sol.|😎🚌|Wait for me.|Espérame.
+cross|/krɔs/|kro:s|cruzar|Una moto de _cross_ *cruza* un río de un salto.|🏍️🌊|Cross the street.|Cruza la calle.
+continue|/kənˈtɪnju/|kontíniu|continuar|Es casi igual en español: un corredor *continúa* hasta el final sin parar.|🏃➡️|Please continue.|Por favor, continúa.
+travel|/ˈtrævəl/|tráevel|viajar|Para *viajar* cruzo el océano en una _travesía_ de seis meses.|🌍🧳|I travel a lot.|Viajo mucho.
+go up|/goʊ ʌp/|gou ap|subir|Mi perro dice _guau_ y *sube* las escaleras con un "¡_aúpa_!".|🐕⬆️|Go up the stairs.|Sube las escaleras.
+go down|/goʊ daʊn/|gou daun|bajar|Mi perro dice _guau_ y *baja* corriendo a una tienda de _donas_.|🐕🍩|Go down, please.|Baja, por favor.
+get in|/gɛt ɪn/|guet in|subir (a un vehículo)|Un _gatito_ se mete (in) al bus para *subir* sin pagar.|🐈🚌|Get in the car.|Sube al auto.
+get out|/gɛt aʊt/|guet aut|bajar (de un vehículo)|El _gatito_ sale (out) del _auto_ para *bajar* a jugar.|🐈🚗|Get out of the car.|Baja del auto.
+drive|/draɪv/|draiv|conducir|En un _drive-in_ (autocine) todos *conducen* hasta la pantalla.|🚗🎬|I drive to work.|Conduzco al trabajo.
+last|/læst/|laest|durar|Un _lastre_ pesado *dura* toda la vida dentro del barco.|⚓⏳|The movie lasts two hours.|La película dura dos horas.
+take (time)|/teɪk/|teik|tardar|Pedí un _taco_ y *tarda* una hora en llegar.|🌮⏳|It takes two hours.|Tarda dos horas.
+## l8 | Rutina diaria | ⏰ | Dormir, levantarse, vestirse y asearse.
+tire|/taɪɚ/|táier|cansar(se)|El camarero _tailandés_ *se cansa* de tanto servir.|🧑‍🍳😮‍💨|I tire easily.|Me canso fácilmente.
+rest|/rɛst/|rest|descansar|Lo que sobra del día, el _resto_, lo uso para *descansar*.|🛋️😌|Rest for ten minutes.|Descansa diez minutos.
+go to bed|/goʊ tu bɛd/|gou tu bed|acostarse|Un _bedel_ del colegio *se acuesta* en la cama del director.|🛏️🧑‍🏫|I go to bed at ten.|Me acuesto a las diez.
+sleep|/slip/|sli:p|dormir|Mi mayor _desliz_: *dormirme* en plena clase.|😴🏫|I sleep eight hours.|Duermo ocho horas.
+wake up|/weɪk ʌp/|ueik ap|despertarse|*Me despierto* en la playa de _Waikiki_ con el despertador.|🏖️⏰|I wake up at six.|Me despierto a las seis.
+get up|/gɛt ʌp/|guet ap|levantarse|El _gatito_ *se levanta* (up) de un salto de mi almohada.|🐈⬆️|I get up early.|Me levanto temprano.
+dress|/drɛs/|dres|vestir(se)|*Me visto* con un _dress code_ de pingüino.|🐧👔|I dress quickly.|Me visto rápido.
+wash|/wɑʃ/|ua:sh|lavar(se)|El _guachimán_ *se lava* la cara con agua helada.|💦💂|Wash your hands.|Lávate las manos.
+clean|/klin/|kli:n|limpiar|En la _clínica_ todo se *limpia* varias veces al día.|🏥🧽|Clean the table.|Limpia la mesa.
+stain|/steɪn/|stein|manchar|Un trozo de _estaño_ derretido *mancha* mi camisa blanca.|🥫👕|Coffee can stain.|El café puede manchar.
+## l9 | Comer y beber | 🍽️ | Comer, desayunar, almorzar, cenar y beber.
+eat|/it/|i:t|comer|Un _ET_ (extraterrestre) *come* una pizza entera.|👽🍕|I eat rice.|Como arroz.
+have (comer/beber)|/hæv/|jaev|tomar (comer o beber)|*Tomo* un jugo en una taza llena de _jabón_.|🧃🧼|I have tea.|Tomo té.
+have breakfast|/hæv ˈbrɛkfəst/|jaev brékfast|desayunar|Por una _brecha_ de la pared *desayuno* rápido (fast).|🥐🧱|I have breakfast at seven.|Desayuno a las siete.
+have lunch|/hæv lʌntʃ/|jaev lanch|almorzar|*Almuerzo* en una _lancha_ en medio del lago.|🚤🍛|I have lunch at noon.|Almuerzo al mediodía.
+have dinner|/hæv ˈdɪnɚ/|jaev díner|cenar|*Ceno* con el _dinero_ que me gané en la lotería.|💵🍽️|We have dinner together.|Cenamos juntos.
+drink|/drɪŋk/|dríngk|beber|Un _dron_ vuela sobre mi vaso y *bebe* un sorbo.|🚁🥤|I drink water.|Bebo agua.
+## l10 | Dinero | 💰 | Comprar, pagar, costar, deber y gastar.
+buy|/baɪ/|bai|comprar|Digo _bye_ (adiós) y me voy corriendo a *comprar*.|👋🛒|I buy bread.|Compro pan.
+rent|/rɛnt/|rent|alquilar|Un _rey_ *alquila* su castillo y luego declara la _renta_.|👑🏰|I rent a room.|Alquilo un cuarto.
+be useful|/bi ˈjusfəl/|bi: iúsful|servir, valer|Una navaja suiza *sirve* para todo porque se puede _usar_ de mil formas.|🔧🇨🇭|This tool is useful.|Esta herramienta es útil.
+cost|/kɔst/|ko:st|costar|Alquilar una casa en la _costa_ *cuesta* una fortuna.|🏖️💸|How much does it cost?|¿Cuánto cuesta?
+pay|/peɪ/|pei|pagar|*Pago* con un sol un _pay_ de manzana.|🥧🪙|I pay in cash.|Pago en efectivo.
+owe|/oʊ/|ou|deber (dinero)|"¡_Oh_!", digo al ver la cuenta: *debo* mil soles.|😮🧾|I owe you ten dollars.|Te debo diez dólares.
+get paid|/gɛt peɪd/|guet peid|cobrar|El _gatito_ *cobra* su sueldo en _pay_ de manzana.|🐈🥧|I get paid on Friday.|Cobro el viernes.
+spend|/spɛnd/|spend|gastar|Una tienda que _expende_ de todo: ahí *gasto* hasta el último sol.|🏪💸|I spend too much.|Gasto demasiado.
+## l11 | Dar, recibir y cambiar | 🎁 | Dar, quitar, recibir, perder, buscar y encontrar.
+give|/gɪv/|guiv|dar|*Doy* un _guiso_ caliente a cada persona que llega.|🍲🎁|Give me the book.|Dame el libro.
+take away|/teɪk əˈweɪ/|teik eguéi|quitar|Me *quitan* mi _taco_ y se lo llevan lejos (away).|🌮🏃|Take away the plate.|Quita el plato.
+receive|/rɪˈsiv/|risí:v|recibir|El _recibidor_ de mi casa *recibe* a todos con alfombra roja.|🚪📬|I receive emails.|Recibo correos.
+lose|/luz/|lu:z|perder|Me *pierdo* en un túnel cuando se va la _luz_.|💡🚶|I lose my keys.|Pierdo mis llaves.
+look for|/lʊk fɔr/|luk for|buscar|*Busco* mis lentes con cuatro lupas (four = 4).|🔍4️⃣|I look for my phone.|Busco mi celular.
+find|/faɪnd/|faind|encontrar|*Encuentro* un anillo muy _fino_ en la arena de la playa.|💍🏖️|I find a coin.|Encuentro una moneda.
+show|/ʃoʊ/|shou|mostrar|En el _show_ un mago *muestra* un conejo gigante.|🎩🐇|Show me the photo.|Muéstrame la foto.
+change|/tʃeɪndʒ/|chéindy|cambiar|*Cambio* mi _chancho_ por una moto.|🐖🏍️|Change the plan.|Cambia el plan.
+## l12 | Coger y mover | 📦 | Coger, llevar, usar, tirar, traer, enviar y poner.
+take|/teɪk/|teik|coger, llevar|*Cojo* un _taco_ mexicano con las dos manos y me lo *llevo*.|🌮🤲|Take the bus.|Toma el bus.
+leave|/liv/|li:v|dejar, irse|*Dejo* una nota _leve_ en la mesa y me *voy*.|📝🚪|I leave at six.|Me voy a las seis.
+use|/juz/|iu:z|usar|Mi abuela *usa* un _huso_ para hilar lana todos los días.|🧶👵|I use my phone.|Uso mi celular.
+throw|/θroʊ/|throu|tirar, lanzar|*Lanzo* un caballo de _Troya_ por la ventana.|🐴🪟|Throw the ball.|Lanza la pelota.
+fall|/fɔl/|fo:l|caer|Una _falla_ en la escalera me hace *caer* con la bandeja.|🪜😵|I fall in the snow.|Me caigo en la nieve.
+pick up|/pɪk ʌp/|pik ap|recoger|Con un _pico_ de pájaro *recojo* granos del suelo (up).|🐦🌾|Pick up your toys.|Recoge tus juguetes.
+bring|/brɪŋ/|bring|traer|Un perro da un _brinco_ y me *trae* la pelota.|🐕⚾|Bring water.|Trae agua.
+send|/sɛnd/|send|enviar|*Envío* una carta por un _sendero_ del bosque.|✉️🌲|Send me a message.|Envíame un mensaje.
+put|/pʊt/|put|poner|*Pongo* la pelota en el hoyo con un _putt_ perfecto.|⛳🏌️|Put the book here.|Pon el libro aquí.
+place|/pleɪs/|pleis|colocar|*Coloco* una estatua gigante en la _plaza_.|🗽🏙️|Place it on the table.|Colócalo en la mesa.
+add|/æd/|aed|añadir, sumar|Un mago hace una _adición_ en el aire: *añade* un conejo, y otro más.|🎩➕|Add salt, please.|Añade sal, por favor.
+join|/dʒɔɪn/|dyoin|juntar, unir|Una _joya_ *une* dos anillos con un destello.|💍🔗|Join us.|Únete a nosotros.
+separate|/ˈsɛpəˌreɪt/|sépereit|separar|Es casi igual en español: una cortina _separa_ dos camas.|🪟🛏️|Separate the eggs.|Separa los huevos.
+## l13 | Medir y calcular | 📏 | Faltar, sobrar, contar, medir y operaciones.
+lack|/læk/|laek|faltar|Me *falta* _laca_ para fijar mi peinado de rockero.|💇🎸|We lack time.|Nos falta tiempo.
+be left over|/bi lɛft ˈoʊvɚ/|bi: left óuver|sobrar|En el armario *sobra* un _overol_ de mecánico.|🥼🚪|Two apples are left over.|Sobran dos manzanas.
+count|/kaʊnt/|káunt|contar|Un _conde_ (count) *cuenta* sus monedas de oro toda la noche.|👑🪙|Count to ten.|Cuenta hasta diez.
+measure|/ˈmɛʒɚ/|mézher|medir|El _mesero_ *mide* la sopa con una regla.|🧑‍🍳📏|Measure the table.|Mide la mesa.
+weigh|/weɪ/|uei|pesar|"¡_Ay_!", grita el elefante al *pesarse* en la balanza.|🐘⚖️|Weigh the bag.|Pesa la bolsa.
+calculate|/ˈkælkjəˌleɪt/|káelkiuleit|calcular|Es casi igual en español: una _calculadora_ de oro *calcula* mi herencia.|🧮🏆|Calculate the cost.|Calcula el costo.
+subtract|/səbˈtrækt/|sabtráekt|restar|Un ladrón *resta* joyas de la caja: las _sustrae_ una por una.|🥷➖|Subtract two from ten.|Resta dos de diez.
+multiply|/ˈmʌltəˌplaɪ/|máltiplai|multiplicar|Es casi igual: los conejos se _multiplican_ cada minuto.|🐰✖️|Multiply by two.|Multiplica por dos.
+divide|/dɪˈvaɪd/|diváid|dividir|Un cuchillo *divide* una torta en ocho partes iguales.|🍰➗|Divide the cake.|Divide la torta.
+## l14 | Abrir, cerrar, arreglar | 🔧 | Permitir, empezar, terminar, abrir, llamar y arreglar.
+allow|/əˈlaʊ/|eláu|permitir|El _aloe_ vera *permite* que mi piel sane rápido.|🌿🧴|Allow me to help.|Permíteme ayudar.
+withstand|/wɪðˈstænd/|uidhstáend|aguantar, resistir|*Aguanto* de pie un día entero en el _stand_ de la feria.|🎪💪|The bridge can withstand storms.|El puente aguanta tormentas.
+bother|/ˈbɑðɚ/|bá:dher|molestar|Un grillo en la _boda_ *molesta* a todos los invitados.|🦗💒|Don't bother me.|No me molestes.
+begin|/bɪˈgɪn/|biguín|empezar|El desfile de _bikini_ ya *empieza*: ¡todos a sus puestos!|👙🏁|Begin now.|Empieza ya.
+end|/ɛnd/|end|terminar|"Por _ende_...", dice el cuentacuentos, y el cuento *termina*.|📕🔚|The movie ends at ten.|La película termina a las diez.
+open|/ˈoʊpən/|óupen|abrir|Un tenista *abre* la puerta del estadio en pleno _Open_.|🎾🚪|Open the door.|Abre la puerta.
+close|/kloʊz/|klouz|cerrar|En la _clausura_ del evento se *cierra* el telón.|🎭🔒|Close the window.|Cierra la ventana.
+call|/kɔl/|ko:l|llamar|*Llamo* por teléfono a una _col_ (repollo) y me contesta.|📞🥬|Call me.|Llámame.
+solve|/sɑlv/|sa:lv|solucionar, resolver|Un _solvente_ químico *soluciona* hasta las manchas más viejas.|🧪✅|Solve the problem.|Resuelve el problema.
+fix|/fɪks/|fiks|arreglar|Un _ficus_ torcido: lo *arreglo* con una vara y mucho cariño.|🪴🔧|Fix the car.|Arregla el auto.
+destroy|/dɪˈstrɔɪ/|distróy|destruir, estropear|Es casi igual en español: una bola gigante *destruye* mi casa.|💥🏠|Don't destroy it.|No lo destruyas.
+break|/breɪk/|breik|romper|El _breque_ (freno) del bus se *rompe* en plena bajada.|🚌🔧|Don't break the glass.|No rompas el vaso.
+cut|/kʌt/|kat|cortar|Con un _cutter_ *corto* un papel gigante en tiras.|✂️📄|Cut the paper.|Corta el papel.
+stick|/stɪk/|stik|pegar|*Pego* un _sticker_ gigante en mi laptop.|🏷️💻|Stick it on the wall.|Pégalo en la pared.
